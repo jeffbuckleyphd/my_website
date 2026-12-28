@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="My research connects spatial ability, comparative judgement and research credibility in technology and engineering education.">
 
-<title>My Research Programme – Jeffrey Buckley, PhD</title>
+<title>My research programme – Jeffrey Buckley, PhD</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -35,7 +36,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -77,6 +77,209 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
+<style>
+/* This file uses the site-wide typography, colours and width from styles.scss. */
+#quarto-content > main#jb-research { margin: 0; padding: 0; }
+#jb-research > #title-block-header { display: none; }
+#jb-research p, #jb-research h1, #jb-research h2, #jb-research h3 { margin: 0; }
+#jb-research .rp-heading h2, #jb-research .rp-map h2.rp-intersections { margin: 0; border: none; padding: 0; }
+#jb-research .rp-map h2 { margin: 0; }
+#jb-research .jb-hero { padding-block: clamp(2.1rem, 3.65vw, 3.3rem); }
+#jb-research .jb-hero h1 {
+  font-size: clamp(2.45rem, 1.15rem + 3.55vw, 4.3rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+  margin-bottom: .85rem;
+}
+#jb-research .jb-hero p { max-width: 49rem; line-height: 1.52; text-wrap: pretty; }
+#jb-research .rp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .48rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--jb-green);
+  text-decoration: none !important;
+  padding-block: .3rem;
+}
+#jb-research .rp-link span {
+  text-decoration: underline;
+  text-decoration-color: var(--jb-salmon);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .27em;
+}
+#jb-research .rp-link:hover { color: #a64036; }
+
+/* All labels and questions are HTML text. The SVG draws only the connections. */
+#jb-research .rp-map {
+  position: relative;
+  display: grid;
+  grid-template-columns: 29.7% 40.6% 29.7%;
+  grid-template-rows: 5.7rem 7.65rem 4.25rem 4.8rem 6.05rem 5.05rem;
+  place-items: center;
+  isolation: isolate;
+}
+#jb-research .rp-paths {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+#jb-research .rp-hub, #jb-research .rp-pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: .8rem 1rem;
+  border-radius: .55rem;
+  border: 1.5px solid #87aaa8;
+  background: var(--bs-body-bg, #fffdfa);
+}
+#jb-research .rp-hub {
+  grid-area: 3 / 2 / 5 / 3;
+  width: 73%;
+  min-height: 8rem;
+  font-size: clamp(1.48rem, 2.03vw, 1.82rem);
+  line-height: 1.12;
+  letter-spacing: -.028em;
+  background: #ffe5d9;
+  border-color: var(--jb-salmon);
+}
+#jb-research .rp-pillar { width: 93%; min-height: 7.4rem; }
+#jb-research .rp-pillar h3 {
+  max-width: 17.5rem;
+  font-size: clamp(1.34rem, 1.79vw, 1.56rem);
+  line-height: 1.12;
+  letter-spacing: -.028em;
+}
+#jb-research .rp-number {
+  margin-bottom: .4rem;
+  color: #ad4136;
+  font-size: .79rem;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+#jb-research .rp-spatial { grid-area: 1 / 2 / 2 / 3; align-self: start; width: 68%; margin-top: 1.65rem; }
+#jb-research .rp-spatial h3 { max-width: 14rem; }
+#jb-research .rp-assessment { grid-area: 4 / 1 / 6 / 2; }
+#jb-research .rp-credibility { grid-area: 4 / 3 / 6 / 4; }
+#jb-research .rp-intersections { display: none; }
+#jb-research .rp-question {
+  width: 100%;
+  padding: .58rem .2rem;
+  background: var(--bs-body-bg, #fffdfa);
+  text-align: center;
+}
+#jb-research .rp-question h3 {
+  font: 700 clamp(.66rem, .84vw, .74rem)/1.48 "Inter", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .085em;
+  margin-bottom: .38rem;
+}
+#jb-research .rp-question p { max-width: 15.7rem; margin-inline: auto; line-height: 1.46; text-wrap: balance; }
+#jb-research .rp-left  { grid-area: 2 / 1 / 4 / 2; align-self: end; }
+#jb-research .rp-right { grid-area: 2 / 3 / 4 / 4; align-self: end; }
+#jb-research .rp-bottom { grid-area: 5 / 2 / 7 / 3; align-self: end; margin-bottom: 1.65rem; width: 92%; }
+#jb-research .rp-bottom p { max-width: 22.75rem; }
+
+/* Interest summaries and the expandable account of the research programme. */
+#jb-research .rp-interests {
+  background: var(--jb-cream);
+  border-block: 1px solid var(--jb-line);
+  padding-block: clamp(2rem, 3.3vw, 2.85rem);
+}
+#jb-research .rp-heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
+#jb-research .rp-heading h2 { font-size: clamp(1.88rem, 2.68vw, 2.38rem); }
+#jb-research .rp-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 2rem; }
+#jb-research .rp-interest {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-inline: clamp(1.15rem, 2.7vw, 2.45rem);
+}
+#jb-research .rp-interest:first-child { padding-left: 0; }
+#jb-research .rp-interest:last-child { padding-right: 0; }
+#jb-research .rp-interest + .rp-interest { border-left: 1px solid var(--jb-line); }
+#jb-research .rp-interest h3 { font-size: clamp(1.4rem, 1.88vw, 1.63rem); margin-bottom: .8rem; }
+#jb-research .rp-interest p { font-size: 1rem; line-height: 1.59; margin-bottom: 1.1rem; text-wrap: pretty; }
+#jb-research .rp-interest a { margin-top: auto; }
+#jb-research .rp-more summary {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.85rem 0;
+  font: 600 clamp(1.22rem, 1.7vw, 1.5rem)/1.35 "Outfit", sans-serif;
+  color: var(--jb-green);
+  letter-spacing: -.022em;
+  cursor: pointer;
+  list-style: none;
+}
+#jb-research .rp-more summary::-webkit-details-marker { display: none; }
+#jb-research .rp-more summary:hover { color: #a64036; }
+#jb-research .rp-more summary i { display: inline-block; font-size: .88em; }
+#jb-research .rp-more[open] summary i { transform: rotate(45deg); }
+#jb-research .rp-body { max-width: 49rem; padding-bottom: 2rem; }
+#jb-research .rp-body h3 { margin: 1.6rem 0 .65rem; }
+#jb-research .rp-body p + p, #jb-research .rp-body ul { margin-top: 1rem; }
+#jb-research .rp-body li::marker { color: #ad4136; }
+
+/* Smaller viewports switch to a flow layout. The text is never scaled as an image. */
+@media (max-width: 1090px) {
+  #jb-research .rp-paths { display: none; }
+  #jb-research .rp-map {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto;
+    place-items: stretch;
+    gap: 1.12rem .9rem;
+    padding-block: 2rem;
+  }
+  #jb-research .rp-map > .rp-pillar, #jb-research .rp-map > .rp-question {
+    grid-area: auto;
+    width: auto;
+    min-height: 0;
+    align-self: stretch;
+    margin: 0;
+  }
+  #jb-research .rp-hub { grid-area: auto / 1 / auto / -1; width: 100%; min-height: 0; font-size: 1.6rem; padding: 1.25rem; }
+  #jb-research .rp-pillar { padding: 1.1rem .75rem; }
+  #jb-research .rp-pillar h3 { max-width: none; font-size: 1.32rem; }
+  #jb-research .rp-number { font-size: .7rem; }
+  #jb-research .rp-map h2.rp-intersections { display: block; grid-column: 1 / -1; font-size: 1.6rem; padding-top: 1rem; }
+  #jb-research .rp-question { border-top: 2px solid var(--jb-salmon); text-align: left; padding: .95rem 0 .35rem; }
+  #jb-research .rp-question h3 { font-size: .7rem; letter-spacing: .06em; text-wrap: pretty; }
+  #jb-research .rp-question p { max-width: none; text-wrap: pretty; }
+  #jb-research .rp-interest { padding-inline: 1.05rem; }
+  #jb-research .rp-interest h3 { font-size: 1.31rem; }
+}
+@media (max-width: 767.98px) {
+  #jb-research .jb-kicker { font-size: .665rem; letter-spacing: .1em; gap: .52rem; }
+  #jb-research .jb-hero h1 { font-size: clamp(2.3rem, 9.8vw, 3.25rem); }
+  #jb-research .rp-map, #jb-research .rp-columns { grid-template-columns: 1fr; }
+  #jb-research .rp-map { gap: .72rem; padding-block: 1.5rem 1.9rem; }
+  #jb-research .rp-hub { padding: 1rem .8rem; font-size: 1.44rem; }
+  #jb-research .rp-pillar { display: grid; grid-template-columns: 3.95rem 1fr; text-align: left; gap: .8rem; padding: .96rem .82rem; }
+  #jb-research .rp-pillar h3 { font-size: 1.2rem; line-height: 1.22; text-wrap: pretty; }
+  #jb-research .rp-number { margin: 0; letter-spacing: .07em; font-size: .65rem; }
+  #jb-research .rp-map h2.rp-intersections { padding: 1.25rem 0 .48rem; }
+  #jb-research .rp-question p { font-size: 1.055rem; }
+  #jb-research .rp-heading { flex-direction: column; align-items: flex-start; }
+  #jb-research .rp-columns { gap: 1.5rem; margin-top: 1.5rem; }
+  #jb-research .rp-interest { padding: 0; }
+  #jb-research .rp-interest + .rp-interest { border-left: none; border-top: 1px solid var(--jb-line); padding-top: 1.5rem; }
+  #jb-research .rp-interest .jb-kicker { margin-bottom: .76rem; }
+  #jb-research .rp-interest p { margin-bottom: .62rem; }
+  #jb-research .rp-more summary { padding: 1.45rem 0; }
+}
+@media print {
+  #jb-research .rp-map, #jb-research .rp-interest, #jb-research .rp-question { break-inside: avoid; }
+}
+</style>
 
 
 </head>
@@ -149,224 +352,131 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">My Research Programme</h1>
-</div>
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
-  </div>
-  
+<main id="jb-research"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap">
+      <div class="jb-kicker">Technology &amp; engineering education</div>
+      <h1>My research programme</h1>
+      <p>I study how students learn, how we assess their work and how we can strengthen the evidence that informs education.</p>
+    </div>
+  </header>
 
+  <!-- Diagram. Edit the pillar labels and questions below, outside the SVG. -->
+  <section id="research-pillars" class="jb-wrap rp-map" aria-labelledby="rp-focus">
+    <svg class="rp-paths" viewbox="0 0 1240 536" preserveaspectratio="none" fill="none" aria-hidden="true" focusable="false">
+      <path stroke="#92b3ae" stroke-width="1.8" stroke-dasharray="6 6" d="M184 337V120Q184 87 217 87H1023Q1056 87 1056 120V337 M184 394V428Q184 463 220 463H1020Q1056 463 1056 428V394"></path>
+      <path stroke="#fa8375" stroke-width="2.4" d="M620 139V264 M337 365L480 282 M903 365L760 282"></path>
+      <g fill="#fa8375">
+        <circle cx="620" cy="176" r="5.6"></circle>
+        <circle cx="404" cy="326" r="5.6"></circle>
+        <circle cx="836" cy="326" r="5.6"></circle>
+      </g>
+    </svg>
 
-</header>
+    <h2 class="rp-hub" id="rp-focus">Technology and engineering education</h2>
 
+    <div class="rp-pillar rp-spatial">
+      <span class="rp-number">Pillar 01</span>
+      <h3>Learning and spatial ability</h3>
+    </div>
+    <div class="rp-pillar rp-assessment">
+      <span class="rp-number">Pillar 02</span>
+      <h3>Assessment and comparative judgement</h3>
+    </div>
+    <div class="rp-pillar rp-credibility">
+      <span class="rp-number">Pillar 03</span>
+      <h3>Research credibility and meta-research</h3>
+    </div>
 
-<style>
-  /* Base Card Styling */
-  .research-card {
-    border: 1px solid #dee2e6;
-    border-radius: 12px;
-    padding: 1.5rem;
-    height: 100%;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-    background: #ffffff;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
-  }
-  .research-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(0,0,0,0.08);
-    border-color: #adb5bd;
-  }
-  
-  /* Intro Card (The Core Vision) */
-  .intro-card {
-    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-    border: 1px solid #ced4da;
-    padding: 2rem;
-    margin-bottom: 2rem;
-  }
-  .intro-card h3 { margin-top: 0; margin-bottom: 1rem; }
-  .intro-card p { 
-    font-size: 1rem; 
-    line-height: 1.5; /* Increased for better reading flow */
-    margin-bottom: 1rem; /* Adds space between paragraphs */
-  }
-  .intro-card p:last-child { 
-    margin-bottom: 0; /* Keeps the bottom edge of the card neat */
-  }
-  
-  /* Pillar Cards */
-  .pillar-card {
-    display: flex;
-    flex-direction: column;
-  }
-  .pillar-card h3 {
-    margin-top: 0 !important;
-  }
-  
-  /* Bridge Cards (Intersections) */
-  .bridge-card {
-    background: #f8f9fa;
-    border-top: 4px solid #ced4da; 
-    display: flex; 
-    flex-direction: column;
-  }
-  .bridge-card:hover {
-    border-top-color: #6c757d; 
-  }
-  .bridge-title { 
-    font-size: 1.1rem; 
-    color: #495057; 
-    font-weight: 700; 
-  }
-  
-  /* Typography tweaks */
-  .interest-heading { 
-    font-weight: 700; 
-    font-size: 0.95rem; 
-    text-transform: uppercase; 
-    letter-spacing: 0.5px; 
-    color: #6c757d; 
-    margin-top: 1.25rem;
-    padding-top: 1rem;
-    margin-bottom: 0.5rem; 
-    border-top: 1px solid #f1f3f5; 
-  }
+    <h2 class="rp-intersections">Where the pillars meet</h2>
+    <div class="rp-question rp-left">
+      <h3>Spatial ability × Assessment</h3>
+      <p>Can we recognise and assess spatial ability in authentic design tasks?</p>
+    </div>
+    <div class="rp-question rp-right">
+      <h3>Spatial ability × Meta-research</h3>
+      <p>How can we improve the validity of spatial ability measures?</p>
+    </div>
+    <div class="rp-question rp-bottom">
+      <h3>Comparative judgement × Meta-research</h3>
+      <p>How can we test the theoretical claims behind comparative judgement?</p>
+    </div>
+  </section>
 
-  /* --- ALIGNMENT FIX FOR DESKTOP ONLY --- */
-  @media (min-width: 768px) {
-    .pillar-card h3 {
-      height: 120px; /* Rigid lock for main headings */
-      margin-bottom: 0.5rem; 
-    }
-    .pillar-card > p {
-      height: 150px; /* Prevents overlap with Current Interests */
-      margin-bottom: 0;
-    }
-    .bridge-title {
-      height: 80px; /* Rigid lock for intersection titles */
-      margin-bottom: 0.5rem; 
-    }
-  }
-</style>
-<div class="grid">
-<div class="g-col-12">
-<div class="research-card intro-card">
-<p>My research programme is concerned with how education can better support meaningful learning, authentic assessment, and trustworthy knowledge generation, with a particular emphasis on technology and engineering education.</p>
-<p>I study spatial ability because formal education often focuses most directly on disciplinary competence, while cognitive factors that may shape learning and performance receive less sustained attention. Spatial ability has been linked to achievement in STEM, including specifically in technology and engineering contexts, in ways that suggest it may play an important role in students’ educational experiences. Understanding that role more clearly may help make education more supportive, efficient, and equitable.</p>
-<p>I study assessment and comparative judgement because assessment mechanisms influence pedagogy. When assessment is aligned with the aims of a subject, it can support more authentic forms of activity and engagement. I see Adaptive Comparative Judgement as a promising approach for the assessment of complex and open-ended performance, and I am interested in how better designed and more accessible ACJ systems might contribute to better educational practice.</p>
-<p>I conduct meta-research because educational improvement depends on the quality of the knowledge base that informs it. Through editorial and research work, I regularly encounter studies constrained by validity issues or methodological limitations, to the point of reducing their usefulness to the field. Strengthening research practices can improve knowledge generation in general, which in turn can better support educational practice.</p>
-<p>These interests come together in an integrated research programme organised around three intersecting pillars as shown below.</p>
-</div>
-</div>
-</div>
-<section id="research-pillars" class="level3">
-<h3 class="anchored" data-anchor-id="research-pillars">Research Pillars</h3>
-</section>
-<div class="grid">
-<div class="g-col-12 g-col-md-4">
-<section id="learning-and-spatial-ability" class="level3 research-card pillar-card">
-<h3 class="anchored" data-anchor-id="learning-and-spatial-ability">Learning and Spatial Ability</h3>
-<p>Focuses on the role of spatial ability in learning, development, and performance in technology and engineering education.</p>
-<p><a href="./publications/publications_learning_and_spatial_ability.html" class="pillar-pub-link">View my related publications</a></p>
-<div class="interest-heading">
-Current Interests
-</div>
-<ul>
-<li>Spatial ability development through intervention</li>
-<li>Understanding the structure and interrelationships of spatial factors</li>
-<li>Associations between spatial ability and learning</li>
-</ul>
-</section>
-</div>
-<div class="g-col-12 g-col-md-4">
-<section id="assessment-and-comparative-judgement" class="level3 research-card pillar-card">
-<h3 class="anchored" data-anchor-id="assessment-and-comparative-judgement">Assessment and Comparative Judgement</h3>
-<p>Focuses on the use of adaptive comparative judgement for the assessment of complex competencies, typically design.</p>
-<p><a href="./publications/publications_assessment_and_comparative_judgement.html" class="pillar-pub-link">View my related publications</a></p>
-<div class="interest-heading">
-Current Interests
-</div>
-<ul>
-<li>The development of ACJ systems</li>
-<li>The valid assessment of design activity</li>
-<li>Non-educational measurement applications of ACJ</li>
-</ul>
-</section>
-</div>
-<div class="g-col-12 g-col-md-4">
-<section id="research-credibility-and-meta-research" class="level3 research-card pillar-card">
-<h3 class="anchored" data-anchor-id="research-credibility-and-meta-research">Research Credibility and Meta-research</h3>
-<p>Focuses on the improvement of research practices in technology and engineering education.</p>
-<p><a href="./publications/publications_research_credibility_and_meta_research.html" class="pillar-pub-link">View my related publications</a></p>
-<div class="interest-heading">
-Current Interests
-</div>
-<ul>
-<li>Improving replicability in technology and engineering education research</li>
-<li>Examining research robustness, reproducibility, and transparency</li>
-<li>Conducting evidence synthesis and meta-scientific critique</li>
-</ul>
-</section>
-</div>
-</div>
-<section id="research-intersections" class="level3">
-<h3 class="anchored" data-anchor-id="research-intersections">Research Intersections</h3>
-<p>While the pillars above represent distinct domains, my work actively engages them in an interdisciplinary way.</p>
-<div class="grid">
-<div class="g-col-12 g-col-md-4">
-<div class="research-card bridge-card">
-<div class="bridge-title">
-Spatial ability × Assessment
-</div>
-<p>Can spatial ability be recognised and evaluated in authentic assessment contexts?</p>
-</div>
-</div>
-<div class="g-col-12 g-col-md-4">
-<div class="research-card bridge-card">
-<div class="bridge-title">
-Spatial ability × Meta-research
-</div>
-<p>How can we improve validity in spatial ability measurement?</p>
-</div>
-</div>
-<div class="g-col-12 g-col-md-4">
-<div class="research-card bridge-card">
-<div class="bridge-title">
-Comparative Judgement × Meta-research
-</div>
-<p>How can we systematically evaluate and validate the theoretical claims underpinning comparative judgement?</p>
-</div>
-</div>
-</div>
+  <!-- Each paper list is an existing Quarto page. -->
+  <section class="rp-interests" aria-labelledby="current-interests">
+    <div class="jb-wrap">
+      <div class="rp-heading">
+        <h2 id="current-interests">Current interests</h2>
+        <a class="rp-link" href="https://cater-network.com/apps/openacj.html"><span>OpenACJ at CATER</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="rp-columns">
+        <article class="rp-interest" id="learning-and-spatial-ability">
+          <div class="jb-kicker">Pillar 01</div>
+          <h3>Spatial ability</h3>
+          <p>How does spatial ability develop, and when does it help students learn? I study interventions and relationships between different spatial skills.</p>
+          <a class="rp-link" href="./publications/publications_learning_and_spatial_ability.html" aria-label="Related publications on spatial ability"><span>Related publications</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="rp-interest" id="assessment-and-comparative-judgement">
+          <div class="jb-kicker">Pillar 02</div>
+          <h3>Comparative judgement</h3>
+          <p>How do assessors judge complex design work? I develop and study adaptive comparative judgement systems for education and other settings.</p>
+          <a class="rp-link" href="./publications/publications_assessment_and_comparative_judgement.html" aria-label="Related publications on comparative judgement"><span>Related publications</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="rp-interest" id="research-credibility-and-meta-research">
+          <div class="jb-kicker">Pillar 03</div>
+          <h3>Research credibility</h3>
+          <p>How robust are the conclusions we draw from research? I examine replicability, transparency and the way we combine evidence across studies.</p>
+          <a class="rp-link" href="./publications/publications_research_credibility_and_meta_research.html" aria-label="Related publications on research credibility"><span>Related publications</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- The longer description and all nine interests remain accessible on the page. -->
+  <details class="jb-wrap rp-more" id="research-intersections">
+    <summary>How the three research areas fit together <i class="bi bi-plus-lg" aria-hidden="true"></i></summary>
+    <div class="rp-body">
+      <p>When a student develops an idea through a series of sketches, they draw on spatial skills. A teacher assessing the sketches has to decide what those sketches reveal about the student’s thinking. My research connects these two questions with a third. How confident can we be that the evidence supports the judgements we make?</p>
+      <p>My research programme is concerned with how education can better support meaningful learning, authentic assessment, and trustworthy knowledge generation, with a particular emphasis on technology and engineering education.</p>
+      <h3>Learning and spatial ability</h3>
+      <p>I study spatial ability because formal education often focuses most directly on disciplinary competence, while cognitive factors that may shape learning and performance receive less sustained attention. Spatial ability has been linked to achievement in STEM, including specifically in technology and engineering contexts, in ways that suggest it may play an important role in students’ educational experiences. Understanding that role more clearly may help make education more supportive, efficient, and equitable.</p>
+      <ul>
+        <li>Spatial ability development through intervention</li>
+        <li>Understanding the structure and interrelationships of spatial factors</li>
+        <li>Associations between spatial ability and learning</li>
+      </ul>
+      <h3>Assessment and comparative judgement</h3>
+      <p>I study assessment and comparative judgement because assessment mechanisms influence pedagogy. When assessment is aligned with the aims of a subject, it can support more authentic forms of activity and engagement. I see Adaptive Comparative Judgement as a promising approach for the assessment of complex and open-ended performance, and I am interested in how better designed and more accessible ACJ systems might contribute to better educational practice.</p>
+      <ul>
+        <li>The development of ACJ systems</li>
+        <li>The valid assessment of design activity</li>
+        <li>Non-educational measurement applications of ACJ</li>
+      </ul>
+      <h3>Research credibility and meta-research</h3>
+      <p>I conduct meta-research because educational improvement depends on the quality of the knowledge base that informs it. Through editorial and research work, I regularly encounter studies constrained by validity issues or methodological limitations, to the point of reducing their usefulness to the field. Strengthening research practices can improve knowledge generation in general, which in turn can better support educational practice.</p>
+      <ul>
+        <li>Improving replicability in technology and engineering education research</li>
+        <li>Examining research robustness, reproducibility, and transparency</li>
+        <li>Conducting evidence synthesis and meta-scientific critique</li>
+      </ul>
+    </div>
+  </details>
+</main>
 
 
-</section>
 
-</main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
