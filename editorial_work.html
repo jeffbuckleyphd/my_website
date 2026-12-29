@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Jeffrey Buckley’s journal and book series leadership in technology and engineering education, advisory and editorial board roles, and guest-edited research topics and special issues.">
 
-<title>Editorial Work – Jeffrey Buckley, PhD</title>
+<title>Editorial work – Jeffrey Buckley, PhD</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -83,11 +83,258 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
+<style>
+/* Editorial work. The colour palette, fonts and navigation come from styles.scss. */
+#quarto-content > main#jb-editorial { margin: 0; padding: 0; }
+#jb-editorial > #title-block-header:empty { display: none; }
+#jb-editorial {
+  --ed-rule: 1px solid var(--jb-line);
+  --ed-muted: #486462;
+  --ed-space: clamp(2.2rem, 3.55vw, 3.2rem);
+  --ed-side: clamp(1.3rem, 2.8vw, 2.5rem);
+}
+#quarto-content #jb-editorial :is(section,h1,h2,h3,p) { margin: 0; padding: 0; border: 0; }
+#jb-editorial [id] { scroll-margin-top: 7rem; }
+#jb-editorial .jb-hero { padding-block: clamp(2.1rem, 3.65vw, 3.3rem); }
+#quarto-content #jb-editorial .jb-hero h1 {
+  margin-bottom: .85rem;
+  font-size: clamp(2.5rem, 1.15rem + 3.55vw, 4.3rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+}
+#jb-editorial .jb-hero p { max-width: 55rem; line-height: 1.52; text-wrap: pretty; }
+#jb-editorial .bi { display: inline-flex; line-height: 1; }
+
+/* The original PNGs have transparent space around each book. */
+#jb-editorial .ed-leads {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  padding-block: var(--ed-space);
+}
+#jb-editorial .ed-lead {
+  display: grid;
+  grid-template-columns: clamp(7.5rem, 12.5vw, 11.25rem) minmax(0,1fr);
+  gap: clamp(.85rem, 1.32vw, 1.2rem);
+  align-items: center;
+}
+#quarto-content #jb-editorial .ed-lead:first-child { padding-right: var(--ed-side); }
+#quarto-content #jb-editorial .ed-lead + .ed-lead { border-left: var(--ed-rule); padding-left: var(--ed-side); }
+#jb-editorial .ed-cover { display: grid; place-items: center; grid-template-columns: minmax(0,1fr); overflow: hidden; }
+#jb-editorial .ed-cover img { display: block; width: 137.5%; max-width: none; height: auto; }
+#jb-editorial .ed-copy .jb-kicker { margin-bottom: 1.18rem; }
+#quarto-content #jb-editorial .ed-copy h2 {
+  font-size: clamp(1.46rem, 2.1vw, 1.9rem);
+  line-height: 1.115;
+  font-weight: 600;
+  letter-spacing: -.035em;
+  text-wrap: pretty;
+}
+#quarto-content #jb-editorial .ed-copy p {
+  margin-top: 1.13rem;
+  color: var(--ed-muted);
+  font-size: .99rem;
+  line-height: 1.48;
+}
+#jb-editorial .ed-copy p span:first-child { margin-inline: .39rem; }
+#jb-editorial .ed-copy p span:last-child, #jb-editorial .ed-issn { white-space: nowrap; }
+#quarto-content #jb-editorial .ed-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  line-height: 1.45;
+  margin-top: 1.07rem;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+}
+#jb-editorial .ed-cta span {
+  text-decoration: underline;
+  text-decoration-color: var(--jb-salmon);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .27em;
+}
+#jb-editorial .ed-cta .bi { font-size: .94rem; }
+
+/* The names are the links. Each journal's arrow shares its link and focus target. */
+#jb-editorial .ed-band {
+  background: #fffcf6;
+  border-top: var(--ed-rule);
+  padding-block: calc(var(--ed-space) - .22rem) 1.33rem;
+}
+#quarto-content #jb-editorial #other-current-roles {
+  font-size: clamp(1.85rem, 2.7vw, 2.375rem);
+  letter-spacing: -.034em;
+  line-height: 1.14;
+}
+#quarto-content #jb-editorial .ed-roles {
+  margin: 2.35rem 0 0;
+  border-collapse: collapse;
+  border: none;
+  table-layout: fixed;
+  font-size: 1rem;
+}
+#quarto-content #jb-editorial .ed-roles :is(td,th) {
+  padding: .8rem 1.25rem .8rem 0;
+  vertical-align: middle;
+  text-align: left;
+  border: none;
+  border-bottom: var(--ed-rule);
+  background: none;
+  box-shadow: none;
+}
+#quarto-content #jb-editorial .ed-roles thead th {
+  padding-block: 0 1rem;
+  color: var(--jb-green);
+  font-size: .725rem;
+  letter-spacing: .12em;
+  font-weight: 700;
+  line-height: 1.45;
+  text-transform: uppercase;
+}
+#jb-editorial .ed-roles thead th:first-child { width: 26.05%; }
+#jb-editorial .ed-roles thead th:nth-child(2) { width: 50.85%; }
+#jb-editorial .ed-roles tbody tr { position: relative; height: 4.68rem; }
+#quarto-content #jb-editorial .ed-roles tbody td { color: #2c4748; line-height: 1.4; }
+#quarto-content #jb-editorial .ed-roles tbody td:last-child { padding-right: 2.15rem; }
+#jb-editorial .ed-roles .ed-issn { display: block; font-size: .81rem; color: var(--ed-muted); margin-top: .13rem; }
+#quarto-content #jb-editorial .ed-roles tbody th, #quarto-content #jb-editorial .ed-past h3 {
+  font: 600 clamp(1.15rem, 1.5vw, 1.36rem)/1.27 "Outfit", sans-serif;
+  letter-spacing: -.025em;
+  text-transform: none;
+  text-wrap: pretty;
+}
+#quarto-content #jb-editorial .ed-roles tbody a, #quarto-content #jb-editorial .ed-past h3 a {
+  color: var(--jb-green);
+  text-decoration: none;
+}
+#quarto-content #jb-editorial .ed-roles tbody a::after { content: ""; position: absolute; inset: 0; }
+#jb-editorial .ed-roles .bi { position: absolute; top: 50%; right: 0; transform: translateY(-50%); font-size: 1rem; }
+#quarto-content #jb-editorial .ed-roles tr:is(:hover,:focus-within) a,
+#quarto-content #jb-editorial .ed-past h3 a:is(:hover,:focus-visible) {
+  color: #a64036;
+  text-decoration: underline;
+  text-decoration-color: var(--jb-salmon);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .21em;
+}
+
+/* Archive. All entries and guest-edited collections are in the rendered page. */
+#jb-editorial .ed-history { padding: 0; margin: 0; border: none; background: none; }
+#jb-editorial .ed-history summary { display: block; padding: 1.88rem 0 1.65rem; margin: 0; list-style: none; cursor: pointer; }
+#jb-editorial .ed-history summary::-webkit-details-marker { display: none; }
+#jb-editorial .ed-history summary::marker { content: ""; }
+#quarto-content #jb-editorial .ed-history summary h2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: clamp(1.32rem, 1.7vw, 1.54rem);
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  text-wrap: pretty;
+}
+#quarto-content #jb-editorial .ed-history summary:is(:hover,:focus-visible) h2 { color: #a64036; }
+#jb-editorial .ed-toggle {
+  flex: 0 0 1.2rem;
+  height: 1.2rem;
+  margin-right: .11rem;
+  background: linear-gradient(currentColor 0 0) center / 100% 2px no-repeat,
+              linear-gradient(currentColor 0 0) center / 2px 100% no-repeat;
+}
+#jb-editorial .ed-history[open] .ed-toggle { background-size: 100% 2px, 0 0; }
+#jb-editorial .ed-past-item {
+  display: grid;
+  grid-template-columns: 26.05% minmax(0,1fr);
+  border-top: var(--ed-rule);
+  padding: 1.4rem 0;
+}
+#jb-editorial .ed-role { padding-right: 1.25rem; font-size: 1rem; }
+#quarto-content #jb-editorial .ed-past-item p { color: var(--ed-muted); margin-top: .26rem; font-size: .93rem; }
+#jb-editorial .ed-past-item .bi { font-size: .78em; margin-left: .13em; }
+#jb-editorial .ed-past-item ul { margin: .86rem 0 0; padding: 0; list-style: none; max-width: 50rem; }
+#jb-editorial .ed-past-item li { font-size: 1rem; line-height: 1.65; text-wrap: pretty; }
+#quarto-content #jb-editorial .ed-past-item li + li { margin-top: .65rem; }
+
+@media (min-width: 900px) and (max-width: 1120px) {
+  #jb-editorial .ed-lead { grid-template-columns: 27% minmax(0,1fr); gap: .7rem; }
+  #jb-editorial .ed-copy .jb-kicker { font-size: .69rem; letter-spacing: .1em; gap: .56rem; margin-bottom: .82rem; }
+  #jb-editorial .ed-copy .jb-kicker::before { width: 1.65rem; }
+  #quarto-content #jb-editorial .ed-copy p { font-size: .89rem; margin-top: .88rem; }
+  #quarto-content #jb-editorial .ed-cta { margin-top: .88rem; }
+}
+@media (max-width: 899.98px) {
+  #jb-editorial { --ed-space: 2rem; }
+  #jb-editorial [id] { scroll-margin-top: 5.5rem; }
+  #jb-editorial .ed-leads { grid-template-columns: minmax(0,1fr); }
+  #jb-editorial .ed-lead { grid-template-columns: clamp(7.5rem, 24vw, 10.25rem) minmax(0,1fr); gap: clamp(.8rem, 3vw, 1.4rem); }
+  #quarto-content #jb-editorial .ed-lead:first-child { padding: 0 0 1.65rem; }
+  #quarto-content #jb-editorial .ed-lead + .ed-lead { border: 0; border-top: var(--ed-rule); padding: 1.65rem 0 0; }
+  #jb-editorial .ed-copy .jb-kicker { margin-bottom: .7rem; }
+  #quarto-content #jb-editorial .ed-copy p { font-size: .94rem; margin-top: .82rem; }
+  #quarto-content #jb-editorial .ed-cta { margin-top: .77rem; }
+  #quarto-content #jb-editorial .ed-roles { margin-top: 1.55rem; }
+  #jb-editorial .ed-roles, #jb-editorial .ed-roles tbody { display: block; }
+  #jb-editorial .ed-roles thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #jb-editorial .ed-roles tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: .4rem;
+    padding: 1.35rem 2rem 1.35rem 0;
+    height: auto;
+    border-bottom: var(--ed-rule);
+  }
+  #jb-editorial .ed-roles tbody tr:first-child { border-top: var(--ed-rule); }
+  #quarto-content #jb-editorial .ed-roles tbody :is(td,th), #quarto-content #jb-editorial .ed-roles tbody td:last-child {
+    display: block;
+    border: 0;
+    padding: 0;
+  }
+  #quarto-content #jb-editorial .ed-roles tbody td:first-child, #jb-editorial .ed-role {
+    font-size: .73rem;
+    line-height: 1.4;
+    font-weight: 650;
+    color: var(--ed-muted);
+    letter-spacing: .075em;
+    text-transform: uppercase;
+  }
+  #quarto-content #jb-editorial .ed-roles tbody th, #quarto-content #jb-editorial .ed-past h3 { font-size: 1.3rem; }
+  #quarto-content #jb-editorial .ed-roles tbody td:last-child, #quarto-content #jb-editorial .ed-past-item p { font-size: .92rem; color: var(--ed-muted); }
+  #jb-editorial .ed-roles .ed-issn { display: inline-block; font-size: inherit; margin: 0; }
+  #jb-editorial .ed-roles .ed-issn::before { content: "·"; padding: 0 .45rem 0 .2rem; }
+  #jb-editorial .ed-past-item { grid-template-columns: minmax(0,1fr); gap: .4rem; }
+}
+@media (max-width: 575.98px) {
+  #jb-editorial { --ed-space: 1.75rem; }
+  #jb-editorial .jb-hero { padding-block: 1.86rem; }
+  #jb-editorial .jb-kicker { font-size: .69rem; letter-spacing: .11em; gap: .6rem; margin-bottom: .9rem; }
+  #jb-editorial .ed-lead { grid-template-columns: min(24.5vw, 7.5rem) minmax(0,1fr); gap: .66rem; }
+  #jb-editorial .ed-copy .jb-kicker { font-size: .65rem; letter-spacing: .085em; gap: .47rem; }
+  #jb-editorial .ed-copy .jb-kicker::before { width: 1.4rem; }
+  #quarto-content #jb-editorial .ed-copy h2 { font-size: clamp(1.2rem, 5.35vw, 1.45rem); line-height: 1.17; }
+  #quarto-content #jb-editorial .ed-copy p { font-size: .83rem; margin-top: .63rem; }
+  #jb-editorial .ed-copy p span:first-child { margin-inline: .1rem; }
+  #quarto-content #jb-editorial .ed-cta { margin-top: .3rem; padding-block: .52rem; font-size: .94rem; }
+  #quarto-content #jb-editorial #other-current-roles { font-size: 1.67rem; }
+  #jb-editorial .ed-history summary { padding: 1.55rem 0 .4rem; }
+  #jb-editorial .ed-history[open] summary { padding-bottom: 1.42rem; }
+  #quarto-content #jb-editorial .ed-history summary h2 { font-size: 1.22rem; }
+  #jb-editorial .ed-band { padding-bottom: 1.35rem; }
+}
+@media (max-width: 364.98px) {
+  #jb-editorial .ed-roles .ed-issn { display: block; font-size: .86rem; margin-top: .11rem; }
+  #jb-editorial .ed-roles .ed-issn::before { content: none; }
+}
+@media print {
+  #jb-editorial .ed-history::details-content { content-visibility: visible; }
+  #jb-editorial .ed-toggle, #jb-editorial .bi { display: none; }
+  #jb-editorial .ed-leads, #jb-editorial .ed-past-item, #jb-editorial .ed-roles tr { break-inside: avoid; }
+}
+</style>
 
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#jb-editorial">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -155,112 +402,203 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#current-roles" id="toc-current-roles" class="nav-link active" data-scroll-target="#current-roles">Current Roles</a></li>
-  <li><a href="#former-roles" id="toc-former-roles" class="nav-link" data-scroll-target="#former-roles">Former Roles</a></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Editorial Work</h1>
-</div>
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
+<main id="jb-editorial" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap">
+      <div class="jb-kicker">Journals &amp; book series</div>
+      <h1>Editorial work</h1>
+      <p>I work with authors, reviewers and editors across technology and engineering education.</p>
+    </div>
+  </header>
+
+  <!-- Featured roles. The cover files are shared with the homepage. -->
+  <div class="jb-wrap ed-leads" id="current-roles">
+    <section class="ed-lead" aria-labelledby="ijtde">
+      <div class="ed-cover">
+        <img src="images/itde_cover.png" width="1500" height="1383" alt="">
+      </div>
+      <div class="ed-copy">
+        <div class="jb-kicker">Editor-in-Chief</div>
+        <h2 id="ijtde">International Journal of Technology and Design Education</h2>
+        <p>Springer <span aria-hidden="true">·</span> <span>ISSN 0957-7572</span></p>
+        <a class="ed-cta" href="https://link.springer.com/journal/10798/articles" target="_blank" rel="noopener noreferrer">
+          <span>Latest articles</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="ed-lead" aria-labelledby="edee">
+      <div class="ed-cover">
+        <img src="images/edee_cover.png" width="1500" height="1383" alt="">
+      </div>
+      <div class="ed-copy">
+        <div class="jb-kicker">Series Editor</div>
+        <h2 id="edee">Emergent Directions in Engineering Education</h2>
+        <p>Springer <span aria-hidden="true">·</span> <span>ISSN 3091-3144</span></p>
+        <a class="ed-cta" href="https://link.springer.com/series/60303" target="_blank" rel="noopener noreferrer">
+          <span>Browse the series</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </section>
   </div>
-  
+
+  <div class="ed-band">
+    <div class="jb-wrap">
+      <section aria-labelledby="other-current-roles">
+        <h2 id="other-current-roles">Other current roles</h2>
+        <!-- Each role occupies one row. The same information stacks on phones. -->
+        
+<table class="ed-roles caption-top table" aria-labelledby="other-current-roles">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">Role</th>
+<th data-quarto-table-cell-role="th" scope="col">Journal or platform</th>
+<th data-quarto-table-cell-role="th" scope="col">Publisher or operator</th>
+</tr>
+</thead>
+<tbody>
+<tr id="ejee" class="odd">
+<td>Associate Editor</td>
+<th data-quarto-table-cell-role="th" scope="row"><a href="https://www.tandfonline.com/journals/ceee20" target="_blank" rel="noopener noreferrer">European Journal of Engineering Education <span class="bi bi-arrow-up-right" aria-hidden="true"></span></a></th>
+<td>Taylor &amp; Francis <span class="ed-issn">ISSN 0304-3797</span></td>
+</tr>
+<tr id="open-research-europe" class="even">
+<td>Scientific Advisory Board Member</td>
+<th data-quarto-table-cell-role="th" scope="row"><a href="https://ore.eu/scientific-advisory-board" target="_blank" rel="noopener noreferrer">Open Research Europe <span class="bi bi-arrow-up-right" aria-hidden="true"></span></a></th>
+<td>CERN</td>
+</tr>
+<tr id="educare" class="odd">
+<td>Advisory Board Member</td>
+<th data-quarto-table-cell-role="th" scope="row"><a href="https://publicera.kb.se/educare/advisory" target="_blank" rel="noopener noreferrer">Educare <span class="bi bi-arrow-up-right" aria-hidden="true"></span></a></th>
+<td>Malmö University Press <span class="ed-issn">ISSN 2004-5190</span></td>
+</tr>
+<tr id="educational-psychology-review" class="even">
+<td>Editorial Board Member</td>
+<th data-quarto-table-cell-role="th" scope="row"><a href="https://link.springer.com/journal/10648" target="_blank" rel="noopener noreferrer">Educational Psychology Review <span class="bi bi-arrow-up-right" aria-hidden="true"></span></a></th>
+<td>Springer <span class="ed-issn">ISSN 1040-726X</span></td>
+</tr>
+<tr id="sn-social-sciences" class="odd">
+<td>Editorial Board Member</td>
+<th data-quarto-table-cell-role="th" scope="row"><a href="https://link.springer.com/journal/43545" target="_blank" rel="noopener noreferrer">SN Social Sciences <span class="bi bi-arrow-up-right" aria-hidden="true"></span></a></th>
+<td>Springer <span class="ed-issn">ISSN 2662-9283</span></td>
+</tr>
+<tr id="educational-and-developmental-psychologist" class="even">
+<td>Editorial Board Member</td>
+<th data-quarto-table-cell-role="th" scope="row"><a href="https://www.tandfonline.com/journals/rdvp20" target="_blank" rel="noopener noreferrer">The Educational and Developmental Psychologist <span class="bi bi-arrow-up-right" aria-hidden="true"></span></a></th>
+<td>Taylor &amp; Francis <span class="ed-issn">ISSN 2059-0776</span></td>
+</tr>
+</tbody>
+</table>
+
+      </section>
+
+      <!-- Keep the original fragment so bookmarks and search results open the archive. -->
+      <details class="ed-history" id="former-roles">
+        <summary><h2>Former roles &amp; guest editorships <i class="ed-toggle" aria-hidden="true"></i></h2></summary>
+        <div class="ed-past">
+          <div class="ed-past-item" id="former-ijtde">
+            <div class="ed-role">Associate Editor</div>
+            <div>
+              <h3><a href="https://link.springer.com/journal/10798" target="_blank" rel="noopener noreferrer">International Journal of Technology and Design Education <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+              <p>Springer · <span class="ed-issn">ISSN 0957-7572</span></p>
+            </div>
+          </div>
+          <div class="ed-past-item" id="humanities-and-social-sciences-communications">
+            <div class="ed-role">Editorial Board Member</div>
+            <div>
+              <h3><a href="https://www.nature.com/palcomms/" target="_blank" rel="noopener noreferrer">Humanities and Social Sciences Communications <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+              <p>Springer Nature · <span class="ed-issn">ISSN 2662-9992</span></p>
+            </div>
+          </div>
+          <div class="ed-past-item" id="frontiers-in-education">
+            <div class="ed-role">Guest Editor</div>
+            <div>
+              <h3>Frontiers in Education</h3>
+              <p>Frontiers · <span class="ed-issn">ISSN 2504-284X</span></p>
+              <ul>
+                <li>Research topic · <a href="https://www.frontiersin.org/research-topics/53611/spatial-ability-in-stem-learning" target="_blank" rel="noopener noreferrer">Spatial ability in STEM learning <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+                <li>Research topic · <a href="https://www.frontiersin.org/research-topics/27567/current-perspectives-on-the-value-teaching-learning-and-assessment-of-design-in-stem-education" target="_blank" rel="noopener noreferrer">Current perspectives on the value, teaching, learning, and assessment of design in STEM education <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="ed-past-item" id="ejee-special-issue">
+            <div class="ed-role">Guest Editor</div>
+            <div>
+              <h3>European Journal of Engineering Education</h3>
+              <p>Taylor &amp; Francis · <span class="ed-issn">ISSN 0304-3797</span></p>
+              <ul>
+                <li>Special issue · <a href="https://www.tandfonline.com/toc/ceee20/47/1?nav=tocList" target="_blank" rel="noopener noreferrer">Early career engineers and the development of engineering expertise <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="ed-past-item" id="education-sciences">
+            <div class="ed-role">Guest Editor</div>
+            <div>
+              <h3>Education Sciences</h3>
+              <p>MDPI · <span class="ed-issn">ISSN 2227-7102</span></p>
+              <ul>
+                <li>Special issue · <a href="https://www.mdpi.com/journal/education/special_issues/Contemporary_Trends_Issues_Engineering_Education" target="_blank" rel="noopener noreferrer">Contemporary trends and issues in engineering education <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const page = document.getElementById('jb-editorial');
+  const former = document.getElementById('former-roles');
+  if (!page || !former) return;
+
+  // Preserve direct links to former roles and to each guest editorship.
+  function followLink() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !former.contains(target)) return;
+    former.open = true;
+    requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+  }
+  window.addEventListener('hashchange', followLink);
+  document.addEventListener('DOMContentLoaded', () => {
+    if (former.querySelector('mark')) former.open = true;
+    if (location.hash) followLink();
+    else {
+      const match = page.querySelector('mark');
+      if (match && former.contains(match)) {
+        requestAnimationFrame(() => match.scrollIntoView({block:'center'}));
+      }
+    }
+  });
+
+  // Include all roles when printing. Leave the screen as the reader had it.
+  let wasOpen;
+  window.addEventListener('beforeprint', () => {
+    if (wasOpen !== undefined) return;
+    wasOpen = former.open;
+    former.open = true;
+  });
+  window.addEventListener('afterprint', () => {
+    if (wasOpen !== undefined) former.open = wasOpen;
+    wasOpen = undefined;
+  });
+})();
+</script>
 
 
-</header>
 
 
-<p>My editorial work centres on supporting the development, quality, and direction of scholarship in technology and engineering education. It includes journal and book series leadership, editorial and advisory board roles, and guest editing across journals and special issues.</p>
-<div class="columns">
-<div class="column" style="width:50%;">
-<p><img src="images/itde_cover.png" class="img-fluid" style="width:100.0%" alt="International Journal of Technology and Design Education cover"></p>
-<p><strong>Editor in Chief</strong><br>
-<em>International Journal of Technology and Design Education</em><br>
-Springer · ISSN 0957-7572</p>
-<p>See the latest articles in the journal <a href="https://link.springer.com/journal/10798" target="_blank">here</a>.</p>
-</div><div class="column" style="width:50%;">
-<p><img src="images/edee_cover.png" class="img-fluid" style="width:100.0%" alt="Emergent Directions in Engineering Education cover"></p>
-<p><strong>Series Editor</strong><br>
-<em>Emergent Directions in Engineering Education</em><br>
-Springer · ISSN 3091-3144</p>
-<p>See the latest books in the series <a href="https://link.springer.com/series/60303" target="_blank">here</a>.</p>
-</div>
-</div>
-<section id="current-roles" class="level2">
-<h2 class="anchored" data-anchor-id="current-roles">Current Roles</h2>
-<p><strong>Editor in Chief</strong><br>
-<em>International Journal of Technology and Design Education</em><br>
-Published by Springer · ISSN 0957-7572</p>
-<p><strong>Series Editor</strong><br>
-<em>Emergent Directions in Engineering Education</em><br>
-Published by Springer · ISSN 3091-3144</p>
-<p><strong>Associate Editor</strong><br>
-<em>European Journal of Engineering Education</em><br>
-Published by Taylor &amp; Francis · ISSN 0304-3797</p>
-<p><strong>Advisory Board Member</strong><br>
-<em>Educare</em><br>
-Published by Malmö University Press · ISSN 2004-5190</p>
-<p><strong>Editorial Board Member</strong><br>
-<em>Educational Psychology Review</em><br>
-Published by Springer · ISSN 1040-726X</p>
-<p><em>SN Social Sciences</em><br>
-Published by Springer · ISSN 2662-9283</p>
-<p><em>The Educational and Developmental Psychologist</em><br>
-Published by Taylor &amp; Francis · ISSN 2059-0776</p>
-</section>
-<section id="former-roles" class="level2">
-<h2 class="anchored" data-anchor-id="former-roles">Former Roles</h2>
-<p><strong>Associate Editor</strong><br>
-<em>International Journal of Technology and Design Education</em><br>
-Published by Springer · ISSN 0957-7572</p>
-<p><strong>Editorial Board Member</strong><br>
-<em>Humanities and Social Sciences Communications</em><br>
-Published by Springer · ISSN 2662-9992</p>
-<p><strong>Guest Editor</strong><br>
-<em>Frontiers in Education</em><br>
-Published by Frontiers · ISSN 2504-284X<br>
-Research topic on spatial ability in STEM learning. <a href="https://www.frontiersin.org/research-topics/53611/spatial-ability-in-stem-learning" target="_blank">Available here</a><br>
-Research topic on current perspectives on the value, teaching, learning, and assessment of design in STEM education. <a href="https://www.frontiersin.org/research-topics/27567/current-perspectives-on-the-value-teaching-learning-and-assessment-of-design-in-stem-education" target="_blank">Available here</a></p>
-<p><em>European Journal of Engineering Education</em><br>
-Published by Taylor &amp; Francis · ISSN 0304-3797<br>
-Special issue on early career engineers and the development of engineering expertise. <a href="https://www.tandfonline.com/toc/ceee20/47/1?nav=tocList" target="_blank">Available here</a></p>
-<p><em>Educational Sciences</em><br>
-Published by MDPI · ISSN 2227-7102<br>
-Special issue on contemporary trends and issues in engineering education. <a href="https://www.mdpi.com/journal/education/special_issues/Contemporary_Trends_Issues_Engineering_Education" target="_blank">Available here</a></p>
-
-
-</section>
-
-</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Postgraduate modules and teaching materials in research ethics, academic writing, research methodology, statistics and STEM education at TUS and Linköping University.">
 
 <title>Teaching – Jeffrey Buckley, PhD</title>
 <style>
@@ -41,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -83,11 +83,167 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
+<style>
+/* Teaching overview. Shared fonts, colours, header and footer come from styles.scss. */
+#quarto-content > main#jb-teaching { margin: 0; padding: 0; }
+#jb-teaching > #title-block-header:empty { display: none; }
+#jb-teaching {
+  --te-rule: 1px solid var(--jb-line);
+  --te-inset: clamp(1.3rem, 2.55vw, 2.3rem);
+  --te-band: clamp(2.2rem, 3.55vw, 3.2rem);
+  --te-logo: clamp(3.9rem, 5.2vw, 4.7rem);
+}
+#quarto-content #jb-teaching :is(h1,h2,p) { margin: 0; padding: 0; border: 0; }
+#jb-teaching .jb-hero { padding-block: clamp(2.1rem, 3.65vw, 3.3rem); }
+#quarto-content #jb-teaching .jb-hero h1 {
+  margin-bottom: .85rem;
+  font-size: clamp(2.5rem, 1.15rem + 3.55vw, 4.3rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+}
+#jb-teaching .jb-hero p { max-width: 46rem; line-height: 1.52; text-wrap: pretty; }
+
+/* Two groups of modules. Use the same column boundaries for titles, text and links. */
+#jb-teaching .te-group { padding-block: var(--te-band); }
+#jb-teaching .te-group + .te-group {
+  --te-inset: clamp(1.75rem, 3.8vw, 3.42rem);
+  background: #faf4e9;
+  border-top: var(--te-rule);
+}
+#jb-teaching .te-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#jb-teaching .te-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#jb-teaching .te-module {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  scroll-margin-top: 7rem;
+}
+#jb-teaching .te-module:not(:first-child) { border-left: var(--te-rule); padding-left: var(--te-inset); }
+#jb-teaching .te-module:not(:last-child) { padding-right: var(--te-inset); }
+@supports (grid-template-rows: subgrid) {
+  #jb-teaching .te-module {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+}
+#jb-teaching .te-meta {
+  display: flex;
+  align-items: center;
+  gap: clamp(.8rem, 1.1vw, 1rem);
+  margin-bottom: 1.35rem;
+  color: #4b6664;
+  font-size: .89rem;
+  line-height: 1.45;
+}
+#jb-teaching .te-meta img {
+  flex: none;
+  display: block;
+  width: var(--te-logo);
+  height: var(--te-logo);
+  object-fit: contain;
+}
+#jb-teaching .te-meta strong {
+  display: block;
+  color: var(--jb-green);
+  font-size: .835rem;
+  font-weight: 700;
+  letter-spacing: .095em;
+  text-transform: uppercase;
+}
+#jb-teaching .te-meta strong + span { display: block; margin-top: .27rem; }
+#quarto-content #jb-teaching .te-module h2 {
+  font-size: clamp(1.48rem, 2.1vw, 1.9rem);
+  line-height: 1.15;
+  letter-spacing: -.034em;
+  text-wrap: balance;
+  margin-bottom: 1rem;
+}
+#quarto-content #jb-teaching .te-module p {
+  line-height: 1.58;
+  text-wrap: pretty;
+  margin-bottom: 1.57rem;
+}
+#quarto-content #jb-teaching .te-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  color: var(--jb-green);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-top: auto;
+  text-decoration: none;
+}
+#jb-teaching .te-link span {
+  text-decoration: underline;
+  text-decoration-color: var(--jb-salmon);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .27em;
+}
+#jb-teaching .te-link .bi { display: inline-flex; line-height: 1; font-size: 1.14rem; }
+/* Make the whole module clickable, with just one tab stop per module. */
+#jb-teaching .te-link::after { content: ""; position: absolute; inset: 0; }
+#quarto-content #jb-teaching .te-link:is(:hover,:focus-visible) { color: #a64036; }
+#jb-teaching .te-link:is(:hover,:focus-visible) span { text-decoration-color: currentColor; }
+
+@media (min-width: 960px) {
+  #jb-teaching .te-pair h2 { max-width: 16em; }
+}
+@media (min-width: 960px) and (max-width: 1119.98px) {
+  #jb-teaching .te-meta { font-size: .81rem; gap: .65rem; }
+  #jb-teaching .te-meta strong { font-size: .775rem; }
+  #quarto-content #jb-teaching .te-module p { font-size: 1rem; }
+}
+@media (max-width: 959.98px) {
+  #jb-teaching { --te-space: 1.85rem; --te-logo: 4.65rem; }
+  #jb-teaching .te-group { padding-block: 0; }
+  #jb-teaching .te-list { display: block; }
+  #jb-teaching .te-module {
+    display: flex;
+    align-items: flex-start;
+    padding-block: var(--te-space);
+    scroll-margin-top: 5.5rem;
+  }
+  #jb-teaching .te-module:not(:first-child) { border-left: none; border-top: var(--te-rule); padding-left: 0; }
+  #jb-teaching .te-module:not(:last-child) { padding-right: 0; }
+  #jb-teaching .te-meta { gap: .95rem; margin-bottom: .85rem; }
+  #quarto-content #jb-teaching .te-module h2 { font-size: 1.74rem; margin-bottom: .66rem; }
+  #quarto-content #jb-teaching .te-module p { margin-bottom: 1.05rem; }
+}
+@media (min-width: 580px) and (max-width: 959.98px) {
+  #jb-teaching .te-list .te-module { padding-left: calc(var(--te-logo) + 1.55rem); }
+  #jb-teaching .te-meta img { position: absolute; left: 0; top: var(--te-space); }
+  #jb-teaching .te-meta { margin-bottom: .5rem; }
+  #jb-teaching .te-meta strong, #jb-teaching .te-meta strong + span { display: inline; }
+  #jb-teaching .te-meta strong + span { border-left: var(--te-rule); margin-left: .72rem; padding-left: .72rem; }
+  #quarto-content #jb-teaching .te-module h2 { text-wrap: pretty; }
+}
+@media (max-width: 579.98px) {
+  #jb-teaching { --te-space: 1.55rem; --te-logo: 3.45rem; }
+  #jb-teaching .jb-hero { padding-block: 1.86rem; }
+  #jb-teaching .jb-kicker { font-size: .69rem; letter-spacing: .11em; gap: .6rem; margin-bottom: .9rem; }
+  #jb-teaching .te-meta { font-size: .85rem; margin-bottom: .78rem; }
+  #jb-teaching .te-meta strong { font-size: .77rem; }
+  #jb-teaching .te-meta strong + span { margin-top: .1rem; }
+  #quarto-content #jb-teaching .te-module h2 { font-size: clamp(1.4rem, 6.4vw, 1.7rem); margin-bottom: .53rem; }
+  #quarto-content #jb-teaching .te-module p { font-size: 1rem; line-height: 1.55; margin-bottom: .87rem; }
+  #quarto-content #jb-teaching .te-link { font-size: .945rem; }
+}
+@media print {
+  #jb-teaching .te-module { break-inside: avoid; }
+  #jb-teaching .te-link::after { display: none; }
+}
+</style>
 
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#jb-teaching">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -155,107 +311,98 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Teaching</h1>
-</div>
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
+<main id="jb-teaching" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap">
+      <div class="jb-kicker">Postgraduate education</div>
+      <h1>Teaching</h1>
+      <p>I coordinate and teach postgraduate modules at the Technological University of the Shannon and Linköping University.</p>
+    </div>
+  </header>
+
+  <!-- Keep each module link relative to this teaching folder. Quarto resolves the .qmd paths. -->
+  <div class="te-group">
+    <div class="jb-wrap te-list">
+      <article class="te-module" id="research-ethics" aria-labelledby="research-ethics-title">
+        <div class="te-meta">
+          <img src="module-logos/ethics.webp" width="256" height="256" alt="" decoding="async">
+          <div><strong>RES09073</strong> <span>TUS Midlands Midwest</span></div>
+        </div>
+        <h2 id="research-ethics-title">Research Ethics</h2>
+        <p>Examine research misconduct, informed consent and the ethical choices researchers make when collecting and reporting data.</p>
+        <a class="te-link" href="../teaching/module_ethics.html" aria-label="View materials for Research Ethics">
+          <span>View materials</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <article class="te-module" id="academic-writing" aria-labelledby="academic-writing-title">
+        <div class="te-meta">
+          <img src="module-logos/writing.webp" width="256" height="256" alt="" decoding="async">
+          <div><strong>RES09074</strong> <span>TUS Midlands Midwest</span></div>
+        </div>
+        <h2 id="academic-writing-title">Academic Writing</h2>
+        <p>Plan an article or thesis, respond to peer review and communicate the impact of your research.</p>
+        <a class="te-link" href="../teaching/module_writing.html" aria-label="View materials for Academic Writing">
+          <span>View materials</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <article class="te-module" id="research-methodology" aria-labelledby="research-methodology-title">
+        <div class="te-meta">
+          <img src="module-logos/methodology.webp" width="256" height="256" alt="" decoding="async">
+          <div><strong>RES09075</strong> <span>TUS Midlands Midwest</span></div>
+        </div>
+        <h2 id="research-methodology-title">Research Methodology</h2>
+        <p>Connect research questions to theory, study design and methods of analysis in qualitative, quantitative and mixed methods research.</p>
+        <a class="te-link" href="../teaching/module_methodology.html" aria-label="View materials for Research Methodology">
+          <span>View materials</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+    </div>
   </div>
-  
 
+  <div class="te-group">
+    <div class="jb-wrap te-list te-pair">
+      <article class="te-module" id="statistical-literacy-and-reproducible-analysis" aria-labelledby="statistical-literacy-and-reproducible-analysis-title">
+        <div class="te-meta">
+          <img src="module-logos/statistics.webp" width="256" height="256" alt="" decoding="async">
+          <div><strong>RES09085</strong> <span>TUS Midlands Midwest</span></div>
+        </div>
+        <h2 id="statistical-literacy-and-reproducible-analysis-title">Statistical Literacy and Reproducible Analysis</h2>
+        <p>Evaluate statistical analyses, interpret results and make your own quantitative research reproducible.</p>
+        <a class="te-link" href="../teaching/module_statistics.html" aria-label="View materials for Statistical Literacy and Reproducible Analysis">
+          <span>View materials</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
 
-</header>
-
-
-<p>I coordinate and lecture across the following modules. Below, you can access up to date teaching materials for each.</p>
-<div class="grid">
-<div class="g-col-12 g-col-md-3" style="text-align: center;">
-<p><img src="../images/Research_Ethics_Logo.png" class="img-fluid" width="150"></p>
-</div>
-<section id="research-ethics" class="level3 text-primary g-col-12 g-col-md-9">
-<h3 class="text-primary anchored" data-anchor-id="research-ethics">Research Ethics</h3>
-<p><span class="text-muted">RES09073 | Technological University of the Shannon: Midlands Midwest</span></p>
-<p>Critically reflect on research practices, from questionable research practices and open science, to informed consent and ethical philosophies.</p>
-<p><br> <a href="../teaching/module_ethics.html" class="btn btn-outline-primary" role="button">View Materials</a></p>
-</section>
-</div>
-<hr>
-<div class="grid">
-<div class="g-col-12 g-col-md-3" style="text-align: center;">
-<p><img src="../images/Academic_Writing_Logo.png" class="img-fluid" width="150"></p>
-</div>
-<section id="academic-writing" class="level3 text-primary g-col-12 g-col-md-9">
-<h3 class="text-primary anchored" data-anchor-id="academic-writing">Academic Writing</h3>
-<p><span class="text-muted">RES09074 | Technological University of the Shannon: Midlands Midwest</span></p>
-<p>Explore the academic publishing landscape from structuring empirical manuscripts and research theses, through critiquing the peer review process and developing research impact statements.</p>
-<p><br> <a href="../teaching/module_writing.html" class="btn btn-outline-primary" role="button">View Materials</a></p>
-</section>
-</div>
-<hr>
-<div class="grid">
-<div class="g-col-12 g-col-md-3" style="text-align: center;">
-<p><img src="../images/Research_Methodology_Logo.png" class="img-fluid" width="150"></p>
-</div>
-<section id="research-methodology" class="level3 text-primary g-col-12 g-col-md-9">
-<h3 class="text-primary anchored" data-anchor-id="research-methodology">Research Methodology</h3>
-<p><span class="text-muted">RES09075 | Technological University of the Shannon: Midlands Midwest</span></p>
-<p>Develop a broad understanding of research methodology, considering research paradigms, methodological alignment, theories on the nature of knowledge, research credibility, and common quantitative, qualitative, and mixed methods designs.</p>
-<p><br> <a href="../teaching/module_methodology.html" class="btn btn-outline-primary" role="button">View Materials</a></p>
-</section>
-</div>
-<hr>
-<div class="grid">
-<div class="g-col-12 g-col-md-3" style="text-align: center;">
-<p><img src="../images/Statistical_Literacy_Logo.png" class="img-fluid" width="150"></p>
-</div>
-<section id="statistical-literacy-and-reproducible-analysis" class="level3 text-primary g-col-12 g-col-md-9">
-<h3 class="text-primary anchored" data-anchor-id="statistical-literacy-and-reproducible-analysis">Statistical Literacy and Reproducible Analysis</h3>
-<p><span class="text-muted">RES09085 | Technological University of the Shannon: Midlands Midwest</span></p>
-<p>Understand the importance of statistical literacy and reproducibility in quantitative research, and develop skills to critically evaluate statistical analyses and promote reproducibility in your own research.</p>
-<p><br> <a href="../teaching/module_statistics.html" class="btn btn-outline-primary" role="button">View Materials</a></p>
-</section>
-</div>
-<hr>
-<div class="grid">
-<div class="g-col-12 g-col-md-3" style="text-align: center;">
-<p><img src="../images/STEM_Methodologies_Logo.png" class="img-fluid" width="150"></p>
-</div>
-<section id="contemporary-methodologies-in-stem-education-research" class="level3 text-primary g-col-12 g-col-md-9">
-<h3 class="text-primary anchored" data-anchor-id="contemporary-methodologies-in-stem-education-research">Contemporary Methodologies in STEM Education Research</h3>
-<p><span class="text-muted">Linköping University</span></p>
-<p>Explore contemporary methodologies in STEM education research with a focus on methodological alignment, research credibility, and practical implementation.</p>
-<p><br> <a href="../teaching/module_stem_methodology.html" class="btn btn-outline-primary" role="button">View Materials</a></p>
-</section>
-</div>
+      <article class="te-module" id="contemporary-methodologies-in-stem-education-research" aria-labelledby="contemporary-methodologies-in-stem-education-research-title">
+        <div class="te-meta">
+          <img src="module-logos/stem.webp" width="256" height="256" alt="" decoding="async">
+          <div><strong>Linköping University</strong></div>
+        </div>
+        <h2 id="contemporary-methodologies-in-stem-education-research-title">Contemporary Methodologies in STEM Education Research</h2>
+        <p>Explore how researchers choose, justify and apply methods in STEM education research.</p>
+        <a class="te-link" href="../teaching/module_stem_methodology.html" aria-label="View module, Contemporary Methodologies in STEM Education Research">
+          <span>View module</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+    </div>
+  </div>
+</main>
 
 
 
-</main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
