@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="RES09085 at TUS Midlands Midwest. Statistical literacy, reproducible analysis and four RUN-EU workshop presentations on study design and quantitative analysis with SPSS.">
 
-<title>Statistical Literacy and Reproducibile Analysis – Jeffrey Buckley, PhD</title>
+<title>Statistical Literacy and Reproducible Analysis – Jeffrey Buckley, PhD</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -83,11 +83,164 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
+<style>
+/* This module reuses module.css for its seminar table and student zone. */
+#quarto-content #jb-module .md-hero h1 {
+  font-size: clamp(2.35rem, 3.92vw, 3.55rem);
+  line-height: 1.05;
+  max-width: 16em;
+}
+#jb-module .st-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .55rem 1rem;
+}
+#jb-module .st-heading .jb-kicker { margin: 0; gap: .68rem; }
+#jb-module .st-heading .md-link { font-size: .96rem; color: var(--md-muted); }
+#jb-module .st-heading .md-link .bi { font-size: .82rem; }
+#quarto-content #jb-module #seminar-slides {
+  margin-top: 1rem;
+  font-size: clamp(1.75rem, 2.4vw, 2.16rem);
+  text-wrap: pretty;
+}
+#jb-module .st-details { font-size: .93rem; color: var(--md-muted); margin: 1rem 0 0; }
+#jb-module .st-details summary { color: var(--jb-green); font-weight: 600; cursor: pointer; padding: .4rem 0; }
+#jb-module .st-details summary:hover { color: var(--md-rust); }
+#quarto-content #jb-module .st-details p { max-width: 45rem; margin-top: .55rem; }
+#jb-module .st-video { background: #f2f6f1; border-top: var(--md-rule); padding-block: var(--md-space) calc(var(--md-space) + .4rem); }
+#jb-module #video-status { color: var(--md-muted); font-weight: 550; font-size: .91rem; }
+#jb-module .st-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 56%) minmax(0, 1fr);
+  column-gap: clamp(2rem, 3.8vw, 3.4rem);
+  align-items: center;
+  margin-top: 1.8rem;
+}
+#jb-module .st-screen[hidden] + .st-index { grid-column: 1 / -1; }
+#jb-module .st-screen { min-width: 0; container-type: inline-size; }
+#jb-module .st-cover, #jb-module .st-screen iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  min-height: 200px;
+  border-radius: .52rem;
+  border: none;
+  display: block;
+  background: #103c40;
+}
+#jb-module .st-cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fffdfa;
+  padding: clamp(.86rem, 3cqw, 1.35rem) clamp(.9rem, 3.25cqw, 1.45rem) clamp(.7rem, 2.5cqw, 1.1rem);
+  gap: .8rem;
+}
+#jb-module .st-owner { display: flex; align-items: center; gap: .42rem; font-size: clamp(.8rem, 2.4cqw, 1.06rem); font-weight: 500; }
+#jb-module .st-owner img { width: clamp(1.62rem, 5.55cqw, 2.43rem); height: auto; margin-right: .38rem; }
+#jb-module .st-centre { display: flex; align-items: center; justify-content: space-between; gap: .85rem; padding: 1cqw 4cqw; }
+#jb-module .st-centre .jb-kicker { font-size: clamp(.6rem, 1.72cqw, .735rem); color: #ffb1a1; gap: .67rem; margin: 0 0 .82rem; }
+#jb-module .st-centre .jb-kicker::before { width: clamp(1.25rem, 5cqw, 2.15rem); }
+#jb-module #tutorial-title {
+  display: block;
+  font: 600 clamp(1.36rem, 5.78cqw, 2.5rem)/1.13 var(--md-font);
+  letter-spacing: -.035em;
+  max-width: 10.6em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+#jb-module .st-camera { color: #ffac9f; font-size: clamp(1.65rem, 7.7cqw, 3.25rem); }
+#jb-module #tutorial-play {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: white;
+  background: #da3229;
+  border: 0;
+  border-radius: .85rem;
+  padding: 0;
+  width: clamp(3.55rem, 11.6cqw, 5rem);
+  height: clamp(2.8rem, 8.15cqw, 3.56rem);
+  font-size: clamp(1.65rem, 5cqw, 2.1rem);
+}
+#jb-module #tutorial-play:hover { background: #ba312a; }
+#jb-module #tutorial-play:focus-visible { outline-color: white; }
+#jb-module .st-caption {
+  display: flex;
+  gap: .5rem;
+  justify-content: space-between;
+  border-top: 1px solid #729093;
+  padding-top: clamp(.4rem, 1.7cqw, .77rem);
+  font-size: clamp(.745rem, 2cqw, .88rem);
+}
+#jb-module #tutorial-external { margin-top: .8rem; }
+#jb-module .st-index .jb-kicker { margin: 0 0 .9rem; }
+#jb-module #tutorials { padding: 0; margin: 0; list-style: none; }
+#jb-module #tutorials li { padding: 0; margin: 0; border-bottom: var(--md-rule); }
+#jb-module #tutorials li:last-child { border-bottom: 0; }
+#jb-module #tutorials button {
+  display: grid;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 1.02rem .15rem 1.02rem 0;
+  color: var(--jb-green);
+  text-align: left;
+  grid-template-columns: clamp(1.72rem, 2.95vw, 2.55rem) minmax(0,1fr) 1rem;
+  gap: .21rem .48rem;
+  line-height: 1.35;
+}
+#jb-module #tutorials button::before { content: attr(data-number); grid-column: 1; grid-row: 1; font: 500 1.12rem/1.36 var(--md-font); color: #ad453b; }
+#jb-module #tutorials button .bi { grid-row: 1; grid-column: 3; margin-top: .24rem; }
+#jb-module #tutorials strong { grid-column: 2; grid-row: 1; color: var(--jb-green); font: 600 clamp(1.14rem, 1.4vw, 1.27rem)/1.25 var(--md-font); letter-spacing: -.02em; text-wrap: balance; }
+#jb-module #tutorials small { display: block; grid-column: 2; color: var(--md-muted); font-size: .91rem; }
+#jb-module #tutorials button:is([aria-pressed="true"],:hover,:focus-visible) strong {
+  text-decoration: underline;
+  text-decoration-color: var(--jb-salmon);
+  text-underline-offset: .26em;
+  text-decoration-thickness: 2px;
+}
+#jb-module #tutorials button:hover strong { color: var(--md-rust); }
+#jb-module #tutorials .st-availability { grid-column: 2; font-size: .76rem; font-weight: 600; color: var(--md-muted); }
+
+@media (max-width: 959.98px) {
+  #jb-module .st-layout { grid-template-columns: minmax(0,1fr); gap: 1.8rem; }
+  #jb-module .st-index .jb-kicker { margin-bottom: .38rem; }
+  #jb-module .st-heading .md-link { min-height: 2.5rem; }
+  #jb-module .st-details summary { padding-block: .72rem; }
+}
+@media (max-width: 699.98px) {
+  #quarto-content #jb-module .md-hero h1 { font-size: clamp(1.75rem, 7.2vw, 2.4rem); line-height: 1.08; }
+  #jb-module .md-hero .md-logo { align-self: start; }
+  #jb-module .st-heading { gap: .36rem .9rem; }
+  #jb-module .md-public .st-heading .jb-kicker { gap: .5rem; font-size: .67rem; }
+  #jb-module .md-public .st-heading .md-link { font-size: .9rem; }
+  #quarto-content #jb-module #seminar-slides { font-size: 1.6rem; margin-top: .48rem; }
+  #jb-module .st-video { padding-block: 1.75rem 1.18rem; }
+  #jb-module .st-layout { margin-top: 1.16rem; gap: 1.32rem; }
+  #jb-module .st-centre { padding: .5rem 0; }
+  #jb-module .st-centre .jb-kicker { margin-bottom: .4rem; }
+  #jb-module .st-details { margin-top: .64rem; }
+}
+@media (max-width: 480px) {
+  #quarto-content #jb-module .md-hero h1 { grid-column: 1 / -1; max-width: 14em; }
+  #jb-module .md-hero .md-logo { grid-row: 1; width: 2.6rem; justify-self: end; }
+  #jb-module .md-hero .jb-kicker { margin-bottom: 0; align-self: center; }
+  #jb-module .md-hero { row-gap: .6rem; }
+  #quarto-content #jb-module .md-hero p { margin-top: .18rem; }
+}
+@media print {
+  #jb-module .st-screen, #jb-module .st-heading .md-link { display: none; }
+  #jb-module .st-index { grid-column: 1/-1; }
+}
+</style>
 
 
+<link rel="stylesheet" href="module.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#jb-module">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -155,103 +308,258 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#seminar-slides" id="toc-seminar-slides" class="nav-link active" data-scroll-target="#seminar-slides">Seminar Slides</a></li>
-  <li><a href="#supplementary-resources" id="toc-supplementary-resources" class="nav-link" data-scroll-target="#supplementary-resources">Supplementary Resources</a>
-  <ul class="collapse">
-  <li><a href="#workshop-fundamentals-of-quantitative-research-concepts-design-and-core-analyses" id="toc-workshop-fundamentals-of-quantitative-research-concepts-design-and-core-analyses" class="nav-link" data-scroll-target="#workshop-fundamentals-of-quantitative-research-concepts-design-and-core-analyses">Workshop: Fundamentals of quantitative research: Concepts, design, and core analyses</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Statistical Literacy and Reproducibile Analysis</h1>
-<p class="subtitle lead">RES09085 | TUS: Midlands Midwest</p>
-</div>
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
+<main id="jb-module" data-module="statistics" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap md-hero">
+      <div class="jb-kicker"><span>RES09085</span> <span>TUS Midlands Midwest</span></div>
+      <h1>Statistical Literacy and Reproducible Analysis</h1>
+      <p id="module-description">Evaluate statistical analyses, interpret results and make your own quantitative research reproducible.</p>
+      <img class="md-logo" src="module-logos/statistics.webp" width="256" height="256" alt="">
+    </div>
+  </header>
+
+  <div id="public-module">
+    <div class="jb-wrap md-main">
+      <section class="md-public" id="supplementary-resources" aria-labelledby="seminar-slides">
+        <div class="st-heading">
+          <div class="jb-kicker">Supplementary workshop slides</div>
+          <a class="md-link" href="#video-support"><span>Video support</span> <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+        </div>
+        <h2 id="seminar-slides">Fundamentals of quantitative research</h2>
+        <p>These slides accompany the four-part <span class="text-nowrap">RUN-EU</span> workshop from 2026. I’ll add slides for the 2026/27 TUS module as each seminar takes place.</p>
+
+        <!-- Keep the original file formats. Parts 1 and 2 are macro-enabled presentations. -->
+        <table class="md-slides" data-quarto-disable-processing="true" aria-labelledby="seminar-slides">
+          <thead>
+            <tr><th scope="col">Part</th><th scope="col">Topic</th><th scope="col">Slides</th></tr>
+          </thead>
+          <tbody>
+              <tr>
+                <td>01</td>
+                <th scope="row">Thinking like a quantitative researcher</th>
+                <td><a class="md-link" href="../teaching_materials/statistical_literacy/intro_to_quant_research_seminar_1.pptm" download="" aria-label="Download PPTM for workshop part 1"><span>Download PPTM</span> <span class="bi bi-download" aria-hidden="true"></span></a></td>
+              </tr>
+              <tr>
+                <td>02</td>
+                <th scope="row">Designing a quantitative study</th>
+                <td><a class="md-link" href="../teaching_materials/statistical_literacy/intro_to_quant_research_seminar_2.pptm" download="" aria-label="Download PPTM for workshop part 2"><span>Download PPTM</span> <span class="bi bi-download" aria-hidden="true"></span></a></td>
+              </tr>
+              <tr>
+                <td>03</td>
+                <th scope="row">Preparing and exploring data for analysis with SPSS</th>
+                <td><a class="md-link" href="../teaching_materials/statistical_literacy/intro_to_quant_research_seminar_3.pptx" download="" aria-label="Download PPTX for workshop part 3"><span>Download PPTX</span> <span class="bi bi-download" aria-hidden="true"></span></a></td>
+              </tr>
+              <tr>
+                <td>04</td>
+                <th scope="row">Core statistical tests in SPSS and the logic of linear modelling</th>
+                <td><a class="md-link" href="../teaching_materials/statistical_literacy/intro_to_quant_research_seminar_4.pptx" download="" aria-label="Download PPTX for workshop part 4"><span>Download PPTX</span> <span class="bi bi-download" aria-hidden="true"></span></a></td>
+              </tr>
+          </tbody>
+        </table>
+        <details class="st-details" id="workshop-fundamentals-of-quantitative-research-concepts-design-and-core-analyses">
+          <summary>Workshop details and datasets</summary>
+          <p id="part-series-delivered-across-the-regional-university-network-run-eu-in-2026.-the-slides-for-each-part-are-available-below.">I delivered <em>Fundamentals of quantitative research: Concepts, design, and core analyses</em> across the Regional University Network (RUN-EU) in 2026. Some sessions included practical demonstrations and tutorials that the slides only partly cover.</p>
+          <p>I can’t share every dataset publicly. If you need one for a particular session, <a href="mailto:jeffrey.buckley@tus.ie?subject=RES09085%20workshop%20dataset">email me</a> with the part number and I’ll let you know what I can share.</p>
+        </details>
+      </section>
+
+      <details class="md-access" id="student-materials" open="">
+        <summary>
+          <span class="bi bi-lock" aria-hidden="true"></span>
+          Student materials
+          <span class="bi bi-chevron-down" aria-hidden="true"></span>
+        </summary>
+        <div class="md-panel">
+          <p>Use the password shared in class to access the assignment brief, template and class sketches.</p>
+          <noscript>Enable JavaScript to open the student materials. The seminar slides are available without it.</noscript>
+          <div id="module-controls" hidden="">
+            <label for="module-password">Module password</label>
+            <div class="md-password">
+              <input id="module-password" type="password" placeholder="Enter password" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="module-message">
+              <button type="button" id="show-password" aria-label="Show password" aria-controls="module-password"><span class="bi bi-eye" aria-hidden="true"></span></button>
+            </div>
+            <button type="button" class="md-open" id="view-materials">View materials <span class="bi bi-arrow-right" aria-hidden="true"></span></button>
+          </div>
+          <p id="module-message" role="status" aria-live="polite"></p>
+        </div>
+      </details>
+
+      <a class="md-link md-all" href="../teaching/index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> <span>All teaching modules</span></a>
+    </div>
+    <section class="st-video" id="video-support" aria-labelledby="video-heading">
+      <div class="jb-wrap">
+        <div class="st-heading">
+          <h2 id="video-heading">Video support</h2>
+          <span id="video-status">Planned YouTube recordings</span>
+        </div>
+        <div class="st-layout">
+          <div class="st-screen" id="tutorial-player" hidden="">
+            <div class="st-cover">
+              <div class="st-owner">
+                <img src="module-logos/statistics.webp" width="38" height="38" alt="">
+                RES09085 <span aria-hidden="true">·</span> Jeffrey Buckley
+              </div>
+              <div class="st-centre">
+                <div>
+                  <span class="jb-kicker">Statistical literacy</span>
+                  <span id="tutorial-title" aria-live="polite"></span>
+                </div>
+                <span class="st-camera bi bi-camera-video" aria-hidden="true"></span>
+                <button id="tutorial-play" type="button" hidden=""><span class="bi bi-play-fill" aria-hidden="true"></span></button>
+              </div>
+              <div class="st-caption"><span id="tutorial-number"></span><span id="tutorial-state"></span></div>
+            </div>
+            <a class="md-link" id="tutorial-external" target="_blank" rel="noopener noreferrer" hidden=""><span>Watch on YouTube</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="st-index">
+            <div class="jb-kicker">Tutorials</div>
+            <!-- VIDEO LINKS. Paste the YouTube share link or video ID between the quotation marks
+                 for the matching tutorial. Leave it empty while the recording is planned.
+                 To add another tutorial, copy one complete li block. Numbers are automatic. -->
+            <ol id="tutorials">
+              <li data-youtube="">
+                <strong>Checking your data before analysis</strong>
+                <small>Spot missing values and coding errors.</small>
+              </li>
+              <li data-youtube="">
+                <strong>Interpreting a confidence interval</strong>
+                <small>Read an estimate alongside its uncertainty.</small>
+              </li>
+              <li data-youtube="">
+                <strong>Reproducing an analysis in R</strong>
+                <small>Run a script from the raw data to the final table.</small>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
-  
+
+  <!-- No student files, passwords or assignment text belong in this document. -->
+  <section class="jb-wrap md-student" id="student-zone" aria-labelledby="zone-title" hidden=""></section>
+</main>
+<script src="student-zone.js" defer=""></script>
+<script>
+/* The tutorial list is also the source of the video titles and links. */
+(() => {
+  const section = document.getElementById("video-support");
+  const items = [...section.querySelectorAll("#tutorials li")];
+  const screen = document.getElementById("tutorial-player");
+  const poster = screen.querySelector(".st-cover");
+  const play = document.getElementById("tutorial-play");
+  const external = document.getElementById("tutorial-external");
+  const status = document.getElementById("video-status");
+  if (!items.length) { section.hidden = true; return; }
+
+  function videoId(value) {
+    const raw = value.trim();
+    const valid = /^[A-Za-z0-9_-]{11}$/;
+    if (valid.test(raw)) return raw;
+    if (!raw) return "";
+    try {
+      const url = new URL(raw);
+      const host = url.hostname.replace(/^(www\.|m\.|music\.)/, "");
+      const parts = url.pathname.split("/").filter(Boolean);
+      let id = "";
+      if (host === "youtu.be") id = parts[0];
+      if (host === "youtube.com" || host === "youtube-nocookie.com") {
+        if (parts[0] === "watch") id = url.searchParams.get("v");
+        if (["embed", "shorts", "live"].includes(parts[0])) id = parts[1];
+      }
+      if (id && valid.test(id)) return id;
+    } catch { /* Leave an incomplete URL in the planned state. */ }
+    return "";
+  }
+
+  const videos = items.map((item, index) => {
+    const id = videoId(item.dataset.youtube || "");
+    const title = item.querySelector("strong").textContent;
+    const number = String(index + 1).padStart(2, "0");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.setAttribute("aria-controls", screen.id);
+    button.dataset.number = number;
+    button.append(...item.children);
+    const icon = document.createElement("i");
+    icon.className = "bi bi-arrow-right";
+    icon.setAttribute("aria-hidden", "true");
+    button.append(icon);
+    item.replaceChildren(button);
+    button.addEventListener("click", () => select(index, true));
+    return {id, title, number, button};
+  });
+  const available = videos.filter(v => v.id).length;
+  if (available) {
+    status.textContent = available === 1 ? "1 recording available" : available + " recordings available";
+    if (available < videos.length) {
+      for (const video of videos) {
+        const label = document.createElement("span");
+        label.className = "st-availability";
+        label.textContent = video.id ? "Available" : "Planned";
+        video.button.append(label);
+      }
+    }
+  }
+
+  let selected;
+  function resetPlayer() {
+    screen.querySelector("iframe")?.remove();
+    poster.hidden = false;
+    external.hidden = true;
+  }
+  function select(index, scroll) {
+    resetPlayer();
+    selected = videos[index];
+    for (const entry of videos) entry.button.setAttribute("aria-pressed", String(entry === selected));
+    document.getElementById("tutorial-title").textContent = selected.title;
+    document.getElementById("tutorial-number").textContent = "Tutorial " + selected.number;
+    document.getElementById("tutorial-state").textContent = selected.id ? "Watch on YouTube" : "Recording planned";
+    screen.querySelector(".st-camera").hidden = !!selected.id;
+    play.hidden = !selected.id;
+    play.setAttribute("aria-label", "Play " + selected.title + " on YouTube");
+    screen.hidden = false;
+    if (scroll && screen.getBoundingClientRect().top < 70) screen.scrollIntoView({block:"start"});
+  }
+
+  // No third-party player or thumbnail is loaded until a reader presses Play.
+  play.addEventListener("click", () => {
+    if (!selected?.id) return;
+    external.href = "https://www.youtube.com/watch?v=" + selected.id;
+    external.hidden = false;
+    const player = document.createElement("iframe");
+    player.title = selected.title;
+    player.referrerPolicy = "strict-origin-when-cross-origin";
+    player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    player.allowFullscreen = true;
+    player.src = "https://www.youtube-nocookie.com/embed/" + selected.id + "?autoplay=1&playsinline=1";
+    poster.hidden = true;
+    screen.insertBefore(player, external);
+    player.focus({preventScroll:true});
+  });
+  select(Math.max(0, videos.findIndex(v => v.id)), false);
+
+  const publicModule = document.getElementById("public-module");
+  new MutationObserver(() => {
+    if (publicModule.hidden) resetPlayer();
+  }).observe(publicModule, {attributes:true, attributeFilter:["hidden"]});
+  window.addEventListener("pagehide", resetPlayer);
+})();
+</script>
 
 
-</header>
 
 
-<section id="seminar-slides" class="level2">
-<h2 class="anchored" data-anchor-id="seminar-slides">Seminar Slides</h2>
-<p>This module will be first delivered in the 2026/27 Academic Year, at which point all teaching materials will be provided here.</p>
-</section>
-<section id="supplementary-resources" class="level2">
-<h2 class="anchored" data-anchor-id="supplementary-resources">Supplementary Resources</h2>
-<p>On occasion, I deliver seminars on statistical literacy and reproducibility. Below I provide a list of available slides. Please note that actual seminars are often supplemented with tutorials and/or practical demonstrations, so slides alone may not be a complete representation of the seminar. I also may use datasets I cannot share publicly, but may be able to provide the data upon request. Click to download the current version of slides.</p>
-<section id="workshop-fundamentals-of-quantitative-research-concepts-design-and-core-analyses" class="level3">
-<h3 class="anchored" data-anchor-id="workshop-fundamentals-of-quantitative-research-concepts-design-and-core-analyses">Workshop: Fundamentals of quantitative research: Concepts, design, and core analyses</h3>
-<section id="part-series-delivered-across-the-regional-university-network-run-eu-in-2026.-the-slides-for-each-part-are-available-below." class="level4">
-<h4 class="anchored" data-anchor-id="part-series-delivered-across-the-regional-university-network-run-eu-in-2026.-the-slides-for-each-part-are-available-below.">4-part series delivered across the Regional University Network (RUN-EU) in 2026. The slides for each part are available below.</h4>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Seminar</th>
-<th style="text-align: left;">Topic</th>
-<th style="text-align: left;">Slides</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">Thinking like a quantitative researcher</td>
-<td style="text-align: left;"><a href="..\teaching_materials\statistical_literacy\intro_to_quant_research_seminar_1.pptm">Download PPTM</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">Designing a quantitative study</td>
-<td style="text-align: left;"><a href="..\teaching_materials\statistical_literacy\intro_to_quant_research_seminar_2.pptm">Download PPTM</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">Preparing and exploring data for analysis with SPSS</td>
-<td style="text-align: left;"><a href="..\teaching_materials\statistical_literacy\intro_to_quant_research_seminar_3.pptx">Download PPTX</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">4</td>
-<td style="text-align: left;">Core statistical tests in SPSS and the logic of linear modelling</td>
-<td style="text-align: left;"><a href="..\teaching_materials\statistical_literacy\intro_to_quant_research_seminar_4.pptx">Download PPTX</a></td>
-</tr>
-</tbody>
-</table>
-
-
-</section>
-</section>
-</section>
-
-</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
