@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="This page includes conference presentations, posters, workshops, symposia, and seminars delivered in academic and professional settings. These contributions reflect ongoing scholarly engagement with technology education, engineering education, spatial cognition, assessment, comparative judgement, and research methodology.">
+<meta name="description" content="Jeffrey Buckley’s conference presentations, posters, workshops, symposia and seminars in technology and engineering education, spatial cognition, assessment, comparative judgement and research methods.">
 
-<title>Presentations and Workshops – Jeffrey Buckley, PhD</title>
+<title>Presentations &amp; workshops – Jeffrey Buckley, PhD</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -42,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -84,11 +83,186 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
+<style>
+/* This file uses the site fonts, colours and width from styles.scss. */
+#quarto-content > main#jb-events { margin: 0; padding: 0; }
+#jb-events > #title-block-header:empty { display: none; }
+#jb-events {
+  --pw-gap: clamp(1.8rem, 3.9vw, 3.5rem);
+  --pw-rule: 1px solid var(--jb-line);
+  --pw-top: 7rem;
+}
+#jb-events :is(section,article,h2,h3,details,.pw-meta) { scroll-margin-top: var(--pw-top); }
+#jb-events .jb-hero { padding-block: clamp(2.1rem,3.65vw,3.3rem); }
+#jb-events .jb-hero h1 {
+  margin: 0 0 .85rem;
+  font-size: clamp(2.5rem,1.15rem + 3.55vw,4.3rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+}
+#jb-events .jb-hero p { margin: 0; max-width: 54rem; line-height: 1.52; text-wrap: pretty; }
+#jb-events .pw-jump { display: none; }
+
+/* The leading entries align across the two columns. Each archive opens independently. */
+#jb-events .pw-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  padding-block: clamp(2.25rem,3.5vw,3.15rem) clamp(2rem,3.45vw,3.1rem);
+}
+#jb-events .pw-column { margin: 0; min-width: 0; }
+#jb-events .pw-column:first-child { padding-right: var(--pw-gap); }
+#jb-events .pw-column + .pw-column { padding-left: var(--pw-gap); border-left: var(--pw-rule); }
+@supports (grid-template-rows: subgrid) {
+  #jb-events .pw-column { display: grid; grid-row: span 8; grid-template-rows: subgrid; }
+  #jb-events .pw-column > article { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+}
+#quarto-content #jb-events .pw-column h2 {
+  margin: 0;
+  padding: 0 0 clamp(1.2rem,1.95vw,1.75rem);
+  border-bottom: var(--pw-rule);
+  font-size: clamp(1.68rem,2.52vw,2.3rem);
+  line-height: 1.08;
+  letter-spacing: -.037em;
+  text-wrap: wrap;
+}
+#jb-events .pw-column h2 span { display: block; }
+#jb-events article {
+  margin: 0;
+  min-width: 0;
+  padding: 1.55rem 0 .8rem;
+  border-bottom: var(--pw-rule);
+}
+#jb-events .pw-column > article > .pw-entry { min-height: clamp(9.35rem,17.92vw - 5.15rem,11rem); }
+#jb-events .pw-meta {
+  align-items: baseline;
+  gap: clamp(.52rem,1.16vw,1.05rem);
+  margin: 0 0 .85rem;
+  font-size: .73rem;
+  line-height: 1.5;
+}
+#jb-events .pw-meta::before { align-self: flex-start; margin-top: .62em; margin-right: -.2rem; }
+#jb-events .pw-meta span[aria-hidden] { color: #a64036; }
+#jb-events .pw-meta time { font-variant-numeric: tabular-nums; }
+#jb-events article h3 {
+  margin: 0 0 .72rem;
+  padding: 0;
+  font-size: clamp(1.28rem,1.68vw,1.52rem);
+  line-height: 1.22;
+  font-weight: 600;
+  letter-spacing: -.027em;
+  text-wrap: pretty;
+}
+#jb-events article p { margin: 0; line-height: 1.53; text-wrap: pretty; }
+#jb-events .pw-venue { font-size: 1rem; padding-bottom: .6rem; }
+
+/* Native controls stay usable without JavaScript. */
+#jb-events details { border: 0; padding: 0; margin: 0; min-width: 0; background: none; }
+#jb-events summary {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: .75rem;
+  padding: .5rem 0;
+  margin: 0;
+  color: var(--jb-green);
+  font-weight: 600;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+#jb-events summary::marker { content: ""; }
+#jb-events summary::-webkit-details-marker { display: none; }
+#jb-events summary:is(:hover,:focus-visible) { color: #a64036; }
+#jb-events .pw-credit { width: 100%; align-self: start; }
+#jb-events .pw-credit summary { font-size: .91rem; }
+#jb-events .pw-credit summary::before {
+  content: "";
+  flex: 0 0 .9rem;
+  height: .9rem;
+  background: linear-gradient(currentColor 0 0) center / 100% 1.5px no-repeat,
+              linear-gradient(currentColor 0 0) center / 1.5px 100% no-repeat;
+}
+#jb-events .pw-credit[open] summary::before { background-size: 100% 1.5px, 0 0; }
+#jb-events .pw-credit p {
+  margin: .28rem 0 .85rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--jb-salmon);
+  font-size: .97rem;
+  line-height: 1.64;
+}
+#jb-events .pw-credit strong { color: var(--jb-green); }
+#jb-events .pw-more { align-self: start; padding-top: 1rem; }
+#jb-events .pw-more > summary { font-size: 1rem; gap: .72rem; }
+#jb-events .pw-more > summary span {
+  text-decoration: underline;
+  text-decoration-color: var(--jb-salmon);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .29em;
+}
+#jb-events .pw-more > summary::after {
+  content: "";
+  width: .56rem;
+  height: .56rem;
+  flex: none;
+  margin: -.23rem .2rem 0 0;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: rotate(45deg);
+}
+#jb-events .pw-more[open] > summary::after { margin-top: .3rem; transform: rotate(225deg); }
+#quarto-header .dropdown-item[aria-current="page"][href$="presentations_and_workshops.html"]::after {
+  content: "→";
+  float: right;
+  font-weight: 500;
+  margin-left: .5rem;
+}
+
+@media (max-width: 899.98px) {
+  #jb-events { --pw-top: 5.5rem; }
+  #jb-events .pw-columns { display: block; padding-block: 2rem; }
+  #jb-events .pw-column { display: block; }
+  #jb-events .pw-column:first-child { padding: 0; }
+  #jb-events .pw-column + .pw-column { border-left: 0; padding: 0; margin-top: 2.2rem; }
+  #jb-events .pw-column h2 span { display: inline; }
+  #quarto-content #jb-events .pw-column h2 { text-wrap: balance; }
+  #jb-events .pw-column > article { display: block; }
+  #jb-events .pw-column > article > .pw-entry { min-height: 0; }
+  #jb-events .pw-jump { display: inline-flex; gap: .45rem; align-items: center; margin-top: 1rem; font-size: .94rem; font-weight: 600; }
+  #jb-events .jb-hero { padding-block: 1.86rem; }
+  #jb-events .jb-kicker { font-size: .69rem; letter-spacing: .11em; gap: .62rem; }
+  #jb-events .jb-hero .jb-kicker { margin-bottom: .9rem; }
+  #jb-events .pw-meta { margin-bottom: .72rem; }
+  #jb-events .pw-meta::before { width: 1.7rem; margin-right: 0; }
+  #jb-events article { padding: 1.38rem 0 .64rem; }
+  #jb-events article h3 { margin-bottom: .56rem; }
+  #jb-events .pw-venue { padding-bottom: .45rem; }
+  #jb-events .pw-more { padding-top: .77rem; }
+  #jb-events .pw-more > summary { font-size: .96rem; }
+}
+@media (max-width: 360px) {
+  #jb-events .jb-hero h1 { font-size: 2.15rem; }
+  #jb-events .pw-meta { gap: .5rem; font-size: .65rem; }
+  #quarto-content #jb-events .pw-column h2 { font-size: 1.54rem; }
+  #jb-events .pw-more > summary { font-size: .92rem; }
+}
+@media print {
+  #jb-events .pw-columns, #jb-events .pw-column { display: block; }
+  #jb-events .pw-column:first-child, #jb-events .pw-column + .pw-column { padding: 0; border: 0; }
+  #jb-events .pw-column + .pw-column { margin-top: 2rem; }
+  #jb-events .pw-column > article, #jb-events .pw-more article { min-height: 0; display: block; break-inside: avoid; }
+  #jb-events .pw-column > article > .pw-entry { min-height: 0; }
+  #jb-events .pw-more { padding-top: 0; }
+  #jb-events .pw-jump, #jb-events summary, #jb-events .pw-venue { display: none; }
+  #jb-events details::details-content { content-visibility: visible; }
+}
+</style>
 
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#jb-events">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -156,167 +330,385 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#conference-presentations-and-posters" id="toc-conference-presentations-and-posters" class="nav-link active" data-scroll-target="#conference-presentations-and-posters">Conference Presentations and Posters</a>
-  <ul class="collapse">
-  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section">2026</a></li>
-  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2025</a></li>
-  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2024</a></li>
-  <li><a href="#section-3" id="toc-section-3" class="nav-link" data-scroll-target="#section-3">2022</a></li>
-  <li><a href="#section-4" id="toc-section-4" class="nav-link" data-scroll-target="#section-4">2021</a></li>
-  <li><a href="#section-5" id="toc-section-5" class="nav-link" data-scroll-target="#section-5">2019</a></li>
-  <li><a href="#section-6" id="toc-section-6" class="nav-link" data-scroll-target="#section-6">2018</a></li>
-  <li><a href="#section-7" id="toc-section-7" class="nav-link" data-scroll-target="#section-7">2017</a></li>
-  <li><a href="#section-8" id="toc-section-8" class="nav-link" data-scroll-target="#section-8">2015</a></li>
-  </ul></li>
-  <li><a href="#workshops-symposia-and-seminars" id="toc-workshops-symposia-and-seminars" class="nav-link" data-scroll-target="#workshops-symposia-and-seminars">Workshops, Symposia and Seminars</a>
-  <ul class="collapse">
-  <li><a href="#section-9" id="toc-section-9" class="nav-link" data-scroll-target="#section-9">2024</a></li>
-  <li><a href="#section-10" id="toc-section-10" class="nav-link" data-scroll-target="#section-10">2023</a></li>
-  <li><a href="#section-11" id="toc-section-11" class="nav-link" data-scroll-target="#section-11">2018</a></li>
-  <li><a href="#section-12" id="toc-section-12" class="nav-link" data-scroll-target="#section-12">2017</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Presentations and Workshops</h1>
-</div>
 
-<div>
-  <div class="description">
-    This page includes conference presentations, posters, workshops, symposia, and seminars delivered in academic and professional settings. These contributions reflect ongoing scholarly engagement with technology education, engineering education, spatial cognition, assessment, comparative judgement, and research methodology.
+
+
+<main id="jb-events" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap">
+      <div class="jb-kicker">Conferences &amp; events</div>
+      <h1>Presentations &amp; workshops</h1>
+      <p>Conference contributions and seminars with colleagues in Ireland and internationally.</p>
+      <a class="pw-jump" href="#workshops-symposia-and-seminars">Jump to workshops <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+    </div>
+  </header>
+
+  <!-- In each column, keep the latest three articles above the pw-more block.
+       Keep older articles inside pw-more. Retain the section IDs for existing links.
+       Use a unique article ID and matching title ID for each new entry. -->
+  <div class="jb-wrap pw-columns">
+    <section class="pw-column" id="conference-presentations-and-posters" aria-labelledby="presentations-heading" tabindex="-1">
+      <h2 id="presentations-heading">Conference presentations <span>&amp; posters</span></h2>
+
+      <article id="global-curriculum-2026" aria-labelledby="global-curriculum-2026-title">
+        <div class="pw-entry">
+          <div class="jb-kicker pw-meta" id="section">
+            <time datetime="2026">2026</time><span aria-hidden="true">·</span><span>Norrköping, Sweden</span>
+          </div>
+          <h3 id="global-curriculum-2026-title">Technology education as a global curriculum phenomenon: A theory-led definition and typology</h3>
+          <p class="pw-venue">PATT2026 · Technology Education Across Boundaries</p>
+        </div>
+        <details class="pw-credit">
+          <summary aria-describedby="global-curriculum-2026-title">Contributors &amp; details</summary>
+          <p>McLain, M., Murphy, P., El Fadil, B., Yang, Q., Soobik, M., Kangas, K., Roy, É., Schröer, F., Leung, W. Y. A., <strong>Buckley, J.</strong>, Sera, K., Lemon, R., Chia, S. C., McFarlane, C., du Toit, A., Nordlöf, C., Fan, S.-C., &amp; Wells, J. (2026). <em>PATT2026: Technology Education Across Boundaries</em>. Norrköping, Sweden: Linköping University.</p>
+        </details>
+      </article>
+
+      <article id="steam-design-2025" aria-labelledby="steam-design-2025-title">
+        <div class="pw-entry">
+          <div class="jb-kicker pw-meta" id="section-1">
+            <time datetime="2025">2025</time><span aria-hidden="true">·</span><span>Dublin, Ireland</span>
+          </div>
+          <h3 id="steam-design-2025-title">The position of social and emotional learning within current design practices in Irish STEAM education</h3>
+          <p class="pw-venue">Education Research Summit</p>
+        </div>
+        <details class="pw-credit">
+          <summary aria-describedby="steam-design-2025-title">Contributors &amp; details</summary>
+          <p>McDyer, M., Morris, J., &amp; <strong>Buckley, J.</strong> (2025). <em>Education Research Summit</em>. Dublin, Ireland: Department of Education and Youth.</p>
+        </details>
+      </article>
+
+      <article id="graphic-medicine-2024" aria-labelledby="graphic-medicine-2024-title">
+        <div class="pw-entry">
+          <div class="jb-kicker pw-meta" id="section-2">
+            <time datetime="2024">2024</time><span aria-hidden="true">·</span><span>Athlone, Ireland</span>
+          </div>
+          <h3 id="graphic-medicine-2024-title">Harnessing graphic medicine to unlock challenges in end-to-end processing, supply chain logistics and future design thinking for improved innovation and patient safety</h3>
+          <p class="pw-venue">Graphic Medicine 2024</p>
+        </div>
+        <details class="pw-credit">
+          <summary aria-describedby="graphic-medicine-2024-title">Contributors &amp; details</summary>
+          <p>Rowan, N., McDonnell, G., <strong>Buckley, J.</strong>, &amp; Kremer, T. (2024). <em>Graphic Medicine 2024</em>. Athlone, Ireland: Technological University of the Shannon: Midlands Midwest.</p>
+        </details>
+      </article>
+
+      <details class="pw-more" id="more-presentations">
+        <summary><span>More presentations and posters</span></summary>
+
+        <article id="spatial-thinking-2024" aria-labelledby="spatial-thinking-2024-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta">
+              <time datetime="2024">2024</time><span aria-hidden="true">·</span><span>Dublin, Ireland</span>
+            </div>
+            <h3 id="spatial-thinking-2024-title">Spatial thinking and STEM: A study on the development and transfer of spatial skills in Irish education</h3>
+            <p class="pw-venue">Spatial Cognition 2024</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="spatial-thinking-2024-title">Contributors &amp; details</summary>
+            <p>Maquet, L., <strong>Buckley, J.</strong>, Dunbar, R., Duffy, G., &amp; Sorby, S. (2024). <em>Spatial Cognition 2024</em>. Dublin, Ireland: TU Dublin.</p>
+          </details>
+        </article>
+
+        <article id="mathematics-curricula-2024" aria-labelledby="mathematics-curricula-2024-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta">
+              <time datetime="2024">2024</time><span aria-hidden="true">·</span><span>Dublin, Ireland</span>
+            </div>
+            <h3 id="mathematics-curricula-2024-title">How is spatial ability development represented in the national mathematics curriculum? A comparative study of Singapore, Ireland, and Sweden</h3>
+            <p class="pw-venue">Spatial Cognition 2024</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="mathematics-curricula-2024-title">Contributors &amp; details</summary>
+            <p>Lin, T.-J., <strong>Buckley, J.</strong>, &amp; Gumaelius, L. (2024). <em>Spatial Cognition 2024</em>. Dublin, Ireland: TU Dublin.</p>
+          </details>
+        </article>
+
+        <article id="think-aloud-2022" aria-labelledby="think-aloud-2022-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-3">
+              <time datetime="2022">2022</time><span aria-hidden="true">·</span><span>Dublin, Ireland</span>
+            </div>
+            <h3 id="think-aloud-2022-title">Unpacking decision making in comparative judgement: A stimulated think-aloud methodology to gain insight into young peoples’ decision making</h3>
+            <p class="pw-venue">AEA-Europe 2022</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="think-aloud-2022-title">Contributors &amp; details</summary>
+            <p>Hartell, E., &amp; <strong>Buckley, J.</strong> (2022). <em>AEA-Europe 2022</em>. Dublin, Ireland: Association for Educational Assessment - Europe.</p>
+          </details>
+        </article>
+
+        <article id="metacognition-2021" aria-labelledby="metacognition-2021-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-4">
+              <time datetime="2021">2021</time><span aria-hidden="true">·</span><span>Rauma, Finland</span>
+            </div>
+            <h3 id="metacognition-2021-title">Fostering metacognitive abilities for the development of the values of technological capability</h3>
+            <p class="pw-venue">PATT2021 · Technology in our hands. Creative pedagogy and ambitious teacher education</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="metacognition-2021-title">Contributors &amp; details</summary>
+            <p>Grant, K., Dunbar, R., &amp; <strong>Buckley, J.</strong> (2021). <em>PATT2021:Technology in our hands. Creative pedagogy and ambitious teacher education</em>. Rauma, Finland: University of Turku.</p>
+          </details>
+        </article>
+
+        <article id="workforce-training-2019" aria-labelledby="workforce-training-2019-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-5">
+              <time datetime="2019">2019</time><span aria-hidden="true">·</span><span>Dublin, Ireland</span>
+            </div>
+            <h3 id="workforce-training-2019-title">Blending immersive and educational technologies to inform sustainability and diversification of workforce training through machine interface learning using sterilization technologies as model – quo vadis?</h3>
+            <p class="pw-venue">10th Kilmer Conference 2019</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="workforce-training-2019-title">Contributors &amp; details</summary>
+            <p>Rowan, N., <strong>Buckley, J.</strong>, Seery, N., &amp; Murray, N. (2019). In <em>10th Kilmer Conference 2019</em>. Dublin, Ireland: Johnson &amp; Johnson.</p>
+          </details>
+        </article>
+
+        <article id="conceptions-of-engineering-2019" aria-labelledby="conceptions-of-engineering-2019-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta">
+              <time datetime="2019">2019</time><span aria-hidden="true">·</span><span>Dublin, Ireland</span>
+            </div>
+            <h3 id="conceptions-of-engineering-2019-title">Engineering education research methods to determine conceptions of engineers and of engineering</h3>
+            <p class="pw-venue">2019 UK and Ireland Engineering Education Research Network Spring Colloquium</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="conceptions-of-engineering-2019-title">Contributors &amp; details</summary>
+            <p><strong>Buckley, J.</strong>, Hyland, T., Gumaelius, L., Seery, N., &amp; Pears, A. (2019). In <em>2019 UK and Ireland Engineering Education Research Network Spring Colloquium</em>. Dublin, Ireland: Technological University Dublin.</p>
+          </details>
+        </article>
+
+        <article id="comparative-judgement-2019" aria-labelledby="comparative-judgement-2019-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta">
+              <time datetime="2019">2019</time><span aria-hidden="true">·</span><span>Haninge, Stockholm, Sweden</span>
+            </div>
+            <h3 id="comparative-judgement-2019-title">The importance and usefulness of comparative judgement for educational assessment</h3>
+            <p class="pw-venue">ResearchED Leads Network Day</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="comparative-judgement-2019-title">Contributors &amp; details</summary>
+            <p><strong>Buckley, J.</strong>, Canty, D., &amp; Seery, N. (2019). In <em>ResearchED Leads Network Day</em>. Haninge, Stockholm, Sweden: ResearchED.</p>
+          </details>
+        </article>
+
+        <article id="fluid-intelligence-2018" aria-labelledby="fluid-intelligence-2018-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-6">
+              <time datetime="2018">2018</time><span aria-hidden="true">·</span><span>Haninge, Stockholm, Sweden</span>
+            </div>
+            <h3 id="fluid-intelligence-2018-title">Spatial ability and fluid intelligence</h3>
+            <p class="pw-venue">ResearchED Leads Network Day</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="fluid-intelligence-2018-title">Contributors &amp; details</summary>
+            <p><strong>Buckley, J.</strong> (2018). In <em>ResearchED Leads Network Day</em>. Haninge, Stockholm, Sweden: ResearchED.</p>
+          </details>
+        </article>
+
+        <article id="assessment-practices-2017" aria-labelledby="assessment-practices-2017-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-7">
+              <time datetime="2017">2017</time><span aria-hidden="true">·</span><span>Stockholm, Sweden</span>
+            </div>
+            <h3 id="assessment-practices-2017-title">Adaptive comparative judgement: A mechanism to enrich and enhance assessment practices to support teaching and learning</h3>
+            <p class="pw-venue">Lärarnas forskningskonferens 2017</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="assessment-practices-2017-title">Contributors &amp; details</summary>
+            <p><strong>Buckley, J.</strong>, Doyle, A., Hartell, E., &amp; Seery, N. (2017). In <em>Lärarnas forskningskonferens 2017</em>. Stockholm, Sweden: Pedagog Stockholm.</p>
+          </details>
+        </article>
+
+        <article id="grading-soft-skills-2015" aria-labelledby="grading-soft-skills-2015-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-8">
+              <time datetime="2015">2015</time><span aria-hidden="true">·</span><span>Limerick, Ireland</span>
+            </div>
+            <h3 id="grading-soft-skills-2015-title">Digital badges in initial technology teacher education: A method for grading explicit soft skills</h3>
+            <p class="pw-venue">Proceedings of EdTech 2015: Beyond the Horizon: Policy, Practice and Possibilities</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="grading-soft-skills-2015-title">Contributors &amp; details</summary>
+            <p>Seery, N., O’Connor, A., Canty, D., &amp; <strong>Buckley, J.</strong> (2015). In P. Gormley (Ed.), <em>Proceedings of EdTech 2015: Beyond the Horizon: Policy, Practice and Possibilities</em>. Limerick, Ireland: Irish Learning Technology Association.</p>
+          </details>
+        </article>
+
+        <article id="badge-validity-2015" aria-labelledby="badge-validity-2015-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta">
+              <time datetime="2015">2015</time><span aria-hidden="true">·</span><span>Limerick, Ireland</span>
+            </div>
+            <h3 id="badge-validity-2015-title">The validity of digital badges as a currency for soft skill attainment</h3>
+            <p class="pw-venue">Proceedings of EdTech 2015: Beyond the Horizon: Policy, Practice and Possibilities</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="badge-validity-2015-title">Contributors &amp; details</summary>
+            <p>Canty, D., <strong>Buckley, J.</strong>, Seery, N., O’Connor, A., &amp; Kelly, M. (2015). In P. Gormley (Ed.), <em>Proceedings of EdTech 2015: Beyond the Horizon: Policy, Practice and Possibilities</em>. Limerick, Ireland: Irish Learning Technology Association.</p>
+          </details>
+        </article>
+      </details>
+    </section>
+
+    <section class="pw-column" id="workshops-symposia-and-seminars" aria-labelledby="workshops-heading" tabindex="-1">
+      <h2 id="workshops-heading">Workshops, symposia <span>&amp; seminars</span></h2>
+
+      <article id="technical-education-2024" aria-labelledby="technical-education-2024-title">
+        <div class="pw-entry">
+          <div class="jb-kicker pw-meta" id="section-9">
+            <time datetime="2024">2024</time><span aria-hidden="true">·</span><span>Nanjing, China</span>
+          </div>
+          <h3 id="technical-education-2024-title">How to view the connection and difference between technical education and engineering education</h3>
+          <p class="pw-venue">41st International Pupils’ Attitudes Towards Technology Conference</p>
+        </div>
+        <details class="pw-credit">
+          <summary aria-describedby="technical-education-2024-title">Contributors &amp; details</summary>
+          <p>de Vries, M., Gu, J., Williams, J., Fowler, A., <strong>Buckley, J.</strong>, McLain, M., El Fadil, B., Kim, J., Ping, Y., Yun, W., Loong Kong, L., Kimseng, T., Guanghai, G., Yong, H., Lemon, R., Hyland, T., McDyer, M., Maquet, L., &amp; Shanliang, H. (2024). <em>The 41st International Pupils’ Attitudes Towards Technology Conference Proceedings 2024</em>. Nanjing, China: Nanjing Normal University.</p>
+        </details>
+      </article>
+
+      <article id="textbook-design-2024" aria-labelledby="textbook-design-2024-title">
+        <div class="pw-entry">
+          <div class="jb-kicker pw-meta">
+            <time datetime="2024">2024</time><span aria-hidden="true">·</span><span>Nanjing, China</span>
+          </div>
+          <h3 id="textbook-design-2024-title">International forum on the design and development of K-12 technical and engineering education textbooks</h3>
+          <p class="pw-venue">41st International Pupils’ Attitudes Towards Technology Conference</p>
+        </div>
+        <details class="pw-credit">
+          <summary aria-describedby="textbook-design-2024-title">Contributors &amp; details</summary>
+          <p>de Vries, M., Gu, J., Williams, J., Fowler, A., <strong>Buckley, J.</strong>, McLain, M., El Fadil, B., Kim, J., Ping, Y., Yun, W., Loong Kong, L., Kimseng, T., Guanghai, G., &amp; Shanliang, H. (2024). <em>The 41st International Pupils’ Attitudes Towards Technology Conference Proceedings 2024</em>. Nanjing, China: Nanjing Normal University.</p>
+        </details>
+      </article>
+
+      <article id="maker-education-2023" aria-labelledby="maker-education-2023-title">
+        <div class="pw-entry">
+          <div class="jb-kicker pw-meta" id="section-10">
+            <time datetime="2023">2023</time><span aria-hidden="true">·</span><span>Liverpool, UK</span>
+          </div>
+          <h3 id="maker-education-2023-title">Maker Education Meets Technology Education: Reflections on Good Practices</h3>
+          <p class="pw-venue">40th International Pupils’ Attitudes Towards Technology Conference</p>
+        </div>
+        <details class="pw-credit">
+          <summary aria-describedby="maker-education-2023-title">Contributors &amp; details</summary>
+          <p>Williams, J., de Vries, M., Klapwijk, R., Fox-Turnbull, W., <strong>Buckley, J.</strong>, Beaumont, H., Westerhof, M., &amp; Yang, Q. (2023). <em>The 40th International Pupils’ Attitudes Towards Technology Conference Proceedings 2023</em>. Liverpool, UK: Liverpool John Moores University.</p>
+        </details>
+      </article>
+
+      <details class="pw-more" id="more-workshops">
+        <summary><span>More workshops and seminars</span></summary>
+
+        <article id="kth-assessment-2018" aria-labelledby="kth-assessment-2018-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-11">
+              <time datetime="2018">2018</time><span aria-hidden="true">·</span><span>Stockholm, Sweden</span>
+            </div>
+            <h3 id="kth-assessment-2018-title">The Capacity of Adaptive Comparative Judgment as a Tool for Educational Assessment</h3>
+            <p class="pw-venue">KTH Royal Institute of Technology Dept. of Learning Higher Seminar</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="kth-assessment-2018-title">Contributors &amp; details</summary>
+            <p><strong>Buckley, J.</strong>, &amp; Doyle, A. (2018). <em>KTH Royal Institute of Technology Dept. of Learning Higher Seminar</em>. Stockholm, Sweden: KTH.</p>
+          </details>
+        </article>
+
+        <article id="collaborative-assessment-2017" aria-labelledby="collaborative-assessment-2017-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta" id="section-12">
+              <time datetime="2017">2017</time><span aria-hidden="true">·</span><span>Stockholm, Sweden</span>
+            </div>
+            <h3 id="collaborative-assessment-2017-title">Bedömningsexempel och sambedömning med hög reliabilitet (Worked Examples and Collaborative Assessment with High Reliability)</h3>
+            <p class="pw-venue">Skolforum 2017</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="collaborative-assessment-2017-title">Contributors &amp; details</summary>
+            <p>Hartell, E., Canty, D., Seery, N., Doyle, A., &amp; <strong>Buckley, J.</strong> (2017). <em>Skolforum 2017</em>. Stockholm, Sweden: Skolforum.</p>
+          </details>
+        </article>
+
+        <article id="eye-tracking-2017" aria-labelledby="eye-tracking-2017-title">
+          <div class="pw-entry">
+            <div class="jb-kicker pw-meta">
+              <time datetime="2017">2017</time><span aria-hidden="true">·</span><span>Westmeath, Ireland</span>
+            </div>
+            <h3 id="eye-tracking-2017-title">Insights from eye-tracking and pupillometry in design education research</h3>
+            <p class="pw-venue">Design Education Research Seminar</p>
+          </div>
+          <details class="pw-credit">
+            <summary aria-describedby="eye-tracking-2017-title">Contributors &amp; details</summary>
+            <p><strong>Buckley, J.</strong>, Seery, N., &amp; Canty, D. (2017). <em>Design Education Research Seminar</em>. Westmeath, Ireland: Athlone Institute of Technology.</p>
+          </details>
+        </article>
+      </details>
+    </section>
   </div>
-</div>
+</main>
+
+<script>
+(() => {
+  const page = document.getElementById('jb-events');
+  if (!page) return;
+
+  const current = document.querySelector('#quarto-header .dropdown-item[href$="presentations_and_workshops.html"]');
+  if (current) {
+    current.classList.add('active');
+    current.setAttribute('aria-current','page');
+  }
+
+  // Open the parent archive and any matching contributor panel before scrolling.
+  function reveal(target) {
+    for (let el = target; el && el !== page; el = el.parentElement) {
+      if (el.tagName === 'DETAILS') el.open = true;
+    }
+  }
+  function followLink() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !page.contains(target)) return;
+    reveal(target);
+    // A year can span both the recent list and the archive.
+    if (target.matches('.pw-meta[id]')) {
+      const year = target.querySelector('time').dateTime;
+      const column = target.closest('.pw-column');
+      const other = column.querySelector('.pw-more time[datetime="' + year + '"]');
+      if (other) reveal(other);
+    }
+    requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+  }
+  window.addEventListener('hashchange',followLink);
+  document.addEventListener('DOMContentLoaded', () => {
+    const matches = page.querySelectorAll('mark');
+    matches.forEach(reveal);
+    if (location.hash) followLink();
+    else if (matches.length) {
+      requestAnimationFrame(() => matches[0].scrollIntoView({block:'center'}));
+    }
+  });
+
+  // Print all references and restore the visitor's view afterwards.
+  let closed;
+  window.addEventListener('beforeprint', () => {
+    if (closed) return;
+    closed = page.querySelectorAll('details:not([open])');
+    closed.forEach(item => { item.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    closed?.forEach(item => { item.open = false; });
+    closed = null;
+  });
+})();
+</script>
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
 
 
-</header>
-
-
-<section id="conference-presentations-and-posters" class="level2">
-<h2 class="anchored" data-anchor-id="conference-presentations-and-posters">Conference Presentations and Posters</h2>
-<section id="section" class="level3">
-<h3 class="anchored" data-anchor-id="section">2026</h3>
-<ul>
-<li><strong>Technology education as a global curriculum phenomenon: A theory-led definition and typology</strong> <br>McLain, M., Murphy, P., El Fadil, B., Yang, Q., Soobik, M., Kangas, K., Roy, É., Schröer, F., Leung, W. Y. A., <strong>Buckley, J.</strong>, Sera, K., Lemon, R., Chia, S. C., McFarlane, C., du Toit, A., Nordlöf, C., Fan, S.-C., &amp; Wells, J. (2026). <em>PATT2026: Technology Education Across Boundaries</em>. Norrköping, Sweden: Linköping University.</li>
-</ul>
-</section>
-<section id="section-1" class="level3">
-<h3 class="anchored" data-anchor-id="section-1">2025</h3>
-<ul>
-<li><strong>The position of social and emotional learning within current design practices in Irish STEAM education</strong> <br>McDyer, M., Morris, J., &amp; <strong>Buckley, J.</strong> (2025). <em>Education Research Summit</em>. Dublin, Ireland: Department of Education and Youth.</li>
-</ul>
-</section>
-<section id="section-2" class="level3">
-<h3 class="anchored" data-anchor-id="section-2">2024</h3>
-<ul>
-<li><p><strong>Harnessing graphic medicine to unlock challenges in end-to-end processing, supply chain logistics and future design thinking for improved innovation and patient safety</strong> <br>Rowan, N., McDonnell, G., <strong>Buckley, J.</strong>, &amp; Kremer, T. (2024). <em>Graphic Medicine 2024</em>. Athlone, Ireland: Technological University of the Shannon: Midlands Midwest.</p></li>
-<li><p><strong>Spatial thinking and STEM: A study on the development and transfer of spatial skills in Irish education</strong> <br>Maquet, L., <strong>Buckley, J.</strong>, Dunbar, R., Duffy, G., &amp; Sorby, S. (2024). <em>Spatial Cognition 2024</em>. Dublin, Ireland: TU Dublin.</p></li>
-<li><p><strong>How is spatial ability development represented in the national mathematics curriculum? A comparative study of Singapore, Ireland, and Sweden</strong> <br>Lin, T.-J., <strong>Buckley, J.</strong>, &amp; Gumaelius, L. (2024). <em>Spatial Cognition 2024</em>. Dublin, Ireland: TU Dublin.</p></li>
-</ul>
-</section>
-<section id="section-3" class="level3">
-<h3 class="anchored" data-anchor-id="section-3">2022</h3>
-<ul>
-<li><strong>Unpacking decision making in comparative judgement: A stimulated think-aloud methodology to gain insight into young peoples’ decision making</strong> <br>Hartell, E., &amp; <strong>Buckley, J.</strong> (2022). <em>AEA-Europe 2022</em>. Dublin, Ireland: Association for Educational Assessment - Europe.</li>
-</ul>
-</section>
-<section id="section-4" class="level3">
-<h3 class="anchored" data-anchor-id="section-4">2021</h3>
-<ul>
-<li><strong>Fostering metacognitive abilities for the development of the values of technological capability</strong> <br>Grant, K., Dunbar, R., &amp; <strong>Buckley, J.</strong> (2021). <em>PATT2021:Technology in our hands. Creative pedagogy and ambitious teacher education</em>. Rauma, Finland: University of Turku.</li>
-</ul>
-</section>
-<section id="section-5" class="level3">
-<h3 class="anchored" data-anchor-id="section-5">2019</h3>
-<ul>
-<li><p><strong>Blending immersive and educational technologies to inform sustainability and diversification of workforce training through machine interface learning using sterilization technologies as model – quo vadis?</strong> <br>Rowan, N., <strong>Buckley, J.</strong>, Seery, N., &amp; Murray, N. (2019). In <em>10th Kilmer Conference 2019</em>. Dublin, Ireland: Johnson &amp; Johnson.</p></li>
-<li><p><strong>Engineering education research methods to determine conceptions of engineers and of engineering</strong> <br><strong>Buckley, J.</strong>, Hyland, T., Gumaelius, L., Seery, N., &amp; Pears, A. (2019). In <em>2019 UK and Ireland Engineering Education Research Network Spring Colloquium</em>. Dublin, Ireland: Technological University Dublin.</p></li>
-<li><p><strong>The importance and usefulness of comparative judgement for educational assessment</strong> <br><strong>Buckley, J.</strong>, Canty, D., &amp; Seery, N. (2019). In <em>ResearchED Leads Network Day</em>. Haninge, Stockholm, Sweden: ResearchED.</p></li>
-</ul>
-</section>
-<section id="section-6" class="level3">
-<h3 class="anchored" data-anchor-id="section-6">2018</h3>
-<ul>
-<li><strong>Spatial ability and fluid intelligence</strong> <br><strong>Buckley, J.</strong> (2018). In <em>ResearchED Leads Network Day</em>. Haninge, Stockholm, Sweden: ResearchED.</li>
-</ul>
-</section>
-<section id="section-7" class="level3">
-<h3 class="anchored" data-anchor-id="section-7">2017</h3>
-<ul>
-<li><strong>Adaptive comparative judgement: A mechanism to enrich and enhance assessment practices to support teaching and learning</strong> <br><strong>Buckley, J.</strong>, Doyle, A., Hartell, E., &amp; Seery, N. (2017). In <em>Lärarnas forskningskonferens 2017</em>. Stockholm, Sweden: Pedagog Stockholm.</li>
-</ul>
-</section>
-<section id="section-8" class="level3">
-<h3 class="anchored" data-anchor-id="section-8">2015</h3>
-<ul>
-<li><p><strong>Digital badges in initial technology teacher education: A method for grading explicit soft skills</strong> <br>Seery, N., O’Connor, A., Canty, D., &amp; <strong>Buckley, J.</strong> (2015). In P. Gormley (Ed.), <em>Proceedings of EdTech 2015: Beyond the Horizon: Policy, Practice and Possibilities</em>. Limerick, Ireland: Irish Learning Technology Association.</p></li>
-<li><p><strong>The validity of digital badges as a currency for soft skill attainment</strong> <br>Canty, D., <strong>Buckley, J.</strong>, Seery, N., O’Connor, A., &amp; Kelly, M. (2015). In P. Gormley (Ed.), <em>Proceedings of EdTech 2015: Beyond the Horizon: Policy, Practice and Possibilities</em>. Limerick, Ireland: Irish Learning Technology Association.</p></li>
-</ul>
-</section>
-</section>
-<section id="workshops-symposia-and-seminars" class="level2">
-<h2 class="anchored" data-anchor-id="workshops-symposia-and-seminars">Workshops, Symposia and Seminars</h2>
-<section id="section-9" class="level3">
-<h3 class="anchored" data-anchor-id="section-9">2024</h3>
-<ul>
-<li><p><strong>How to view the connection and difference between technical education and engineering education</strong> <br>de Vries, M., Gu, J., Williams, J., Fowler, A., <strong>Buckley, J.</strong>, McLain, M., El Fadil, B., Kim, J., Ping, Y., Yun, W., Loong Kong, L., Kimseng, T., Guanghai, G., Yong, H., Lemon, R., Hyland, T., McDyer, M., Maquet, L., &amp; Shanliang, H. (2024). <em>The 41st International Pupils’ Attitudes Towards Technology Conference Proceedings 2024</em>. Nanjing, China: Nanjing Normal University.</p></li>
-<li><p><strong>International forum on the design and development of K-12 technical and engineering education textbooks</strong> <br>de Vries, M., Gu, J., Williams, J., Fowler, A., <strong>Buckley, J.</strong>, McLain, M., El Fadil, B., Kim, J., Ping, Y., Yun, W., Loong Kong, L., Kimseng, T., Guanghai, G., &amp; Shanliang, H. (2024). <em>The 41st International Pupils’ Attitudes Towards Technology Conference Proceedings 2024</em>. Nanjing, China: Nanjing Normal University.</p></li>
-</ul>
-</section>
-<section id="section-10" class="level3">
-<h3 class="anchored" data-anchor-id="section-10">2023</h3>
-<ul>
-<li><strong>Maker Education Meets Technology Education: Reflections on Good Practices</strong> <br>Williams, J., de Vries, M., Klapwijk, R., Fox-Turnbull, W., <strong>Buckley, J.</strong>, Beaumont, H., Westerhof, M., &amp; Yang, Q. (2023). <em>The 40th International Pupils’ Attitudes Towards Technology Conference Proceedings 2023</em>. Liverpool, UK: Liverpool John Moores University.</li>
-</ul>
-</section>
-<section id="section-11" class="level3">
-<h3 class="anchored" data-anchor-id="section-11">2018</h3>
-<ul>
-<li><strong>The Capacity of Adaptive Comparative Judgment as a Tool for Educational Assessment</strong> <br><strong>Buckley, J.</strong>, &amp; Doyle, A. (2018). <em>KTH Royal Institute of Technology Dept. of Learning Higher Seminar</em>. Stockholm, Sweden: KTH.</li>
-</ul>
-</section>
-<section id="section-12" class="level3">
-<h3 class="anchored" data-anchor-id="section-12">2017</h3>
-<ul>
-<li><p><strong>Bedömningsexempel och sambedömning med hög reliabilitet (Worked Examples and Collaborative Assessment with High Reliability)</strong> <br>Hartell, E., Canty, D., Seery, N., Doyle, A., &amp; <strong>Buckley, J.</strong> (2017). <em>Skolforum 2017</em>. Stockholm, Sweden: Skolforum.</p></li>
-<li><p><strong>Insights from eye-tracking and pupillometry in design education research</strong> <br><strong>Buckley, J.</strong>, Seery, N., &amp; Canty, D. (2017). <em>Design Education Research Seminar</em>. Westmeath, Ireland: Athlone Institute of Technology.</p></li>
-</ul>
-
-
-</section>
-</section>
-
-</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
