@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="These invited talks reflect scholarly engagement with technology education, engineering education, spatial cognition, assessment, and research credibility across international academic and professional contexts.">
+<meta name="description" content="Keynotes and invited lectures by Jeffrey Buckley on technology and engineering education, spatial cognition, assessment and research credibility.">
 
-<title>Invited Talks – Jeffrey Buckley, PhD</title>
+<title>Invited talks – Jeffrey Buckley, PhD</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -42,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -84,11 +83,141 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
+<style>
+/* Invited talks. Typography, page width and colours come from styles.scss. */
+#quarto-content > main#jb-talks { margin: 0; padding: 0; }
+#jb-talks > #title-block-header:empty { display: none; }
+#jb-talks { --it-year: 18.15%; --it-pad: clamp(1.7rem,2.52vw,2.28rem); }
+#jb-talks .jb-hero { padding-block: clamp(2.1rem,3.65vw,3.3rem); }
+#jb-talks .jb-hero h1 {
+  margin: 0 0 .85rem;
+  font-size: clamp(2.5rem,1.15rem + 3.55vw,4.3rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+}
+#jb-talks .jb-hero p { margin: 0; max-width: 51rem; line-height: 1.52; text-wrap: pretty; }
+#jb-talks .it-timeline { padding-bottom: clamp(2.25rem,3.15vw,3.25rem); }
+#jb-talks .it-timeline :is(section,details,h2,article) { scroll-margin-top: 7rem; }
+#jb-talks .it-year {
+  display: grid;
+  grid-template-columns: var(--it-year) minmax(0,1fr);
+  align-items: start;
+  margin: 0;
+  padding: var(--it-pad) 0;
+  border-bottom: 1px solid var(--jb-line);
+}
+#jb-talks .it-timeline h2 {
+  margin: 0;
+  padding: 0;
+  border: none;
+  line-height: 1.08;
+  font-weight: 600;
+  font-size: clamp(2.45rem,3.68vw,3.35rem);
+  letter-spacing: -.044em;
+  font-variant-numeric: tabular-nums;
+}
+#jb-talks .it-year:first-child { padding-block: clamp(2rem,3.05vw,2.78rem) clamp(2rem,2.72vw,2.45rem); }
+#jb-talks .it-year:first-child h2 { color: #ce5143; }
+#jb-talks .it-list { min-width: 0; }
+#jb-talks .it-list article { margin: 0; break-inside: avoid; }
+#jb-talks .it-list article + article {
+  margin-top: clamp(1.2rem,1.72vw,1.55rem);
+  padding-top: clamp(1.2rem,1.72vw,1.55rem);
+  border-top: 1px solid var(--jb-line);
+}
+#jb-talks .it-list .jb-kicker { font-size: .73rem; margin-bottom: .78rem; }
+#jb-talks .it-list h3 {
+  margin: 0 0 .42rem;
+  padding: 0;
+  font-size: clamp(1.37rem,1.84vw,1.65rem);
+  font-weight: 600;
+  line-height: 1.23;
+  letter-spacing: -.025em;
+  text-wrap: pretty;
+}
+#jb-talks .it-year:first-child .it-list article:first-child h3 {
+  max-width: 49rem;
+  font-size: clamp(1.65rem,2.33vw,2.12rem);
+  line-height: 1.22;
+  letter-spacing: -.029em;
+  text-wrap: pretty;
+}
+#jb-talks .it-list p { max-width: 58rem; margin: 0; line-height: 1.51; text-wrap: pretty; }
+
+/* Older years work as native, keyboard-accessible disclosures. */
+#jb-talks .it-archive {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--jb-line);
+  background: transparent;
+}
+#jb-talks .it-archive summary {
+  display: block;
+  padding: 1.14rem 0;
+  margin: 0;
+  cursor: pointer;
+  list-style: none;
+  color: var(--jb-green);
+}
+#jb-talks .it-archive summary::-webkit-details-marker { display: none; }
+#jb-talks .it-archive summary::marker { content: ""; }
+#jb-talks .it-archive summary h2 {
+  display: grid;
+  grid-template-columns: var(--it-year) 1fr auto;
+  align-items: center;
+  font-size: clamp(1.68rem,2.1vw,1.93rem);
+  letter-spacing: -.032em;
+}
+#jb-talks .it-count { color: #486462; font: 400 .96rem/1.5 "Inter",sans-serif; letter-spacing: -.012em; }
+#jb-talks .it-sign { position: relative; width: 1.15rem; height: 1.15rem; margin-right: .18rem; }
+#jb-talks .it-sign::before, #jb-talks .it-sign::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+  transform: translateY(-50%);
+}
+#jb-talks .it-sign::after { transform: translateY(-50%) rotate(90deg); }
+#jb-talks .it-archive[open] .it-sign::after { display: none; }
+#jb-talks .it-archive :is(summary:hover,summary:focus-visible) h2 { color: #a64036; }
+#jb-talks .it-archive summary:focus-visible { outline: 3px solid var(--jb-green); outline-offset: 3px; }
+#jb-talks .it-archive > .it-list { margin-left: var(--it-year); padding: .5rem 0 var(--it-pad); }
+#quarto-header .dropdown-item[aria-current="page"][href$="invited_talks.html"]::after {
+  content: "→";
+  float: right;
+  font-weight: 500;
+  margin-left: .5rem;
+}
+@media (max-width: 767.98px) {
+  #jb-talks { --it-year: 6.25rem; --it-pad: 1.65rem; }
+  #jb-talks .jb-hero { padding-block: 1.86rem; }
+  #jb-talks .jb-kicker { font-size: .69rem; letter-spacing: .11em; gap: .6rem; margin-bottom: .9rem; }
+  #jb-talks .it-year, #jb-talks .it-year:first-child { display: block; padding-block: var(--it-pad); }
+  #jb-talks .it-year h2 { margin-bottom: 1rem; font-size: 2.26rem; }
+  #jb-talks .it-list h3 { font-size: clamp(1.26rem,3.8vw,1.44rem); }
+  #jb-talks .it-year:first-child .it-list article:first-child h3 { font-size: clamp(1.43rem,4.3vw,1.7rem); }
+  #jb-talks .it-list .jb-kicker { margin-bottom: .58rem; font-size: .68rem; }
+  #jb-talks .it-list p { font-size: .99rem; }
+  #jb-talks .it-archive > .it-list { margin-left: 0; }
+  #jb-talks .it-archive summary { padding-block: 1.05rem; }
+  #jb-talks .it-archive summary h2 { font-size: 1.6rem; }
+  #jb-talks .it-timeline :is(section,details,h2,article) { scroll-margin-top: 5.5rem; }
+}
+@media print {
+  #jb-talks .it-archive .it-sign { display: none; }
+  #jb-talks .it-archive::details-content { content-visibility: visible; }
+  #jb-talks .it-timeline h2 { break-after: avoid; }
+}
+</style>
 
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#jb-talks">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -156,110 +285,224 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">2026</a></li>
-  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">2025</a></li>
-  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">2024</a></li>
-  <li><a href="#section-3" id="toc-section-3" class="nav-link" data-scroll-target="#section-3">2023</a></li>
-  <li><a href="#section-4" id="toc-section-4" class="nav-link" data-scroll-target="#section-4">2022</a></li>
-  <li><a href="#section-5" id="toc-section-5" class="nav-link" data-scroll-target="#section-5">2021</a></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Invited Talks</h1>
-</div>
 
-<div>
-  <div class="description">
-    These invited talks reflect scholarly engagement with technology education, engineering education, spatial cognition, assessment, and research credibility across international academic and professional contexts.
+
+
+<main id="jb-talks" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap">
+      <div class="jb-kicker">Keynotes &amp; lectures</div>
+      <h1>Invited talks</h1>
+      <p>I speak about technology and engineering education, spatial cognition, assessment and research credibility.</p>
+    </div>
+  </header>
+
+  <div class="jb-wrap it-timeline">
+    <!-- To add a talk, copy one article into the appropriate year's it-list.
+         The Keynote line is optional. The first talk in the first year is featured.
+         Keep the section IDs intact so that older links still work. -->
+
+    <section class="it-year" id="section" aria-labelledby="year-2026">
+      <h2 id="year-2026">2026</h2>
+      <div class="it-list">
+        <article>
+          <div class="jb-kicker">Keynote</div>
+          <h3>Building research credibility in technology education: Lessons from the SCORE project</h3>
+          <p>PATT46 Annual Conference</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="it-year" id="section-1" aria-labelledby="year-2025">
+      <h2 id="year-2025">2025</h2>
+      <div class="it-list">
+        <article>
+          <h3>Developments in primary and secondary level technology education in Ireland</h3>
+          <p>UNESCO International Conference on K-12 Technology and Engineering Education Curricula in the Era of Artificial Intelligence: Conceptual Innovation and Content Development</p>
+        </article>
+
+        <article>
+          <h3>Spatial ability and learning in Graphics</h3>
+          <p>University of Limerick</p>
+        </article>
+
+        <article>
+          <h3>The future of technology education: Where are we heading?</h3>
+          <p>İbn Haldun University &amp; Turkish Technology Team (T3 Foundation)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="it-year" id="section-2" aria-labelledby="year-2024">
+      <h2 id="year-2024">2024</h2>
+      <div class="it-list">
+        <article>
+          <h3>The current status of technology education in Ireland</h3>
+          <p>UNESCO International Conference on K-12 Technology and Engineering Education Schools in the Digital Age: Global Perspectives and Multiple Paths</p>
+        </article>
+
+        <article>
+          <h3>Technology education in Ireland: Ongoing practice reforms &amp; research initiatives</h3>
+          <p>Virginia Polytechnic Institute and State University</p>
+        </article>
+
+        <article>
+          <h3>Teaching open science principles and practices to research students</h3>
+          <p>Regional University Network - European University</p>
+        </article>
+      </div>
+    </section>
+
+    <details class="it-archive" id="section-3">
+      <summary>
+        <h2 id="year-2023">
+          <span>2023</span>
+          <span class="it-count">4 talks</span>
+          <span class="it-sign" aria-hidden="true"></span>
+        </h2>
+      </summary>
+      <div class="it-list">
+        <article>
+          <h3>How can we increase the credibility of technology education research?</h3>
+          <p>KTH Royal Institute of Technology</p>
+        </article>
+
+        <article>
+          <h3>Spatial ability in engineering and physics: Supporting students in learning about and working with free-body diagrams</h3>
+          <p>KTH Royal Institute of Technology</p>
+        </article>
+
+        <article>
+          <h3>An immersive approach to teaching open science principles and practices to research students</h3>
+          <p>Regional University Network - European University</p>
+        </article>
+
+        <article>
+          <div class="jb-kicker">Keynote</div>
+          <h3>The role of research and an international journal for technology teacher education</h3>
+          <p>ITEEA 85th Annual Conference</p>
+        </article>
+      </div>
+    </details>
+
+    <details class="it-archive" id="section-4">
+      <summary>
+        <h2 id="year-2022">
+          <span>2022</span>
+          <span class="it-count">4 talks</span>
+          <span class="it-sign" aria-hidden="true"></span>
+        </h2>
+      </summary>
+      <div class="it-list">
+        <article>
+          <h3>Theorising and investigating the causal mechanism between spatial ability and STEM education</h3>
+          <p>Linköping University</p>
+        </article>
+
+        <article>
+          <h3>Using comparative judgement for educational assessment (with Dr Eva Hartell)</h3>
+          <p>Memorial University of Newfoundland</p>
+        </article>
+
+        <article>
+          <div class="jb-kicker">Keynote</div>
+          <h3>Developments in Adaptive Comparative Judgement for Assessment in Technology Education in Ireland</h3>
+          <p>Annual Swedish Technology Education Research Conference, Linköping University</p>
+        </article>
+
+        <article>
+          <h3>An introduction to comparative judgement for educational assessment</h3>
+          <p>University of Sunderland</p>
+        </article>
+      </div>
+    </details>
+
+    <details class="it-archive" id="section-5">
+      <summary>
+        <h2 id="year-2021">
+          <span>2021</span>
+          <span class="it-count">2 talks</span>
+          <span class="it-sign" aria-hidden="true"></span>
+        </h2>
+      </summary>
+      <div class="it-list">
+        <article>
+          <h3>Comparative judgement: An overview (with Dr Eva Hartell)</h3>
+          <p>Memorial University of Newfoundland</p>
+        </article>
+
+        <article>
+          <h3>Academic perspective of life as a postgraduate (Invited panelist)</h3>
+          <p>Shannon Region Postgraduate Research Conference</p>
+        </article>
+      </div>
+    </details>
+
   </div>
-</div>
+</main>
+
+<script>
+(() => {
+  const page = document.getElementById('jb-talks');
+  if (!page) return;
+
+  // Quarto may leave a dropdown item unmarked on a custom page.
+  const link = document.querySelector('#quarto-header .dropdown-item[href$="invited_talks.html"]');
+  if (link) {
+    link.classList.add('active');
+    link.setAttribute('aria-current','page');
+  }
+  const years = [...page.querySelectorAll('details.it-archive')];
+  for (const year of years) {
+    const n = year.querySelectorAll('article').length;
+    year.querySelector('.it-count').textContent = n + (n === 1 ? ' talk' : ' talks');
+  }
+
+  // Open the relevant year when following a saved link or a Quarto search result.
+  function showYear() {
+    const target = document.getElementById(location.hash.slice(1));
+    const details = target?.closest('#jb-talks details.it-archive');
+    if (details) {
+      details.open = true;
+      requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+    }
+  }
+  // Quarto highlights matching text after it removes the search term from the URL.
+  document.addEventListener('DOMContentLoaded', () => {
+    for (const year of years) {
+      if (year.querySelector('mark')) year.open = true;
+    }
+    const match = page.querySelector('mark');
+    if (!location.hash && match?.closest('details.it-archive')) {
+      requestAnimationFrame(() => match.scrollIntoView({block:'center'}));
+    }
+  });
+  showYear();
+  window.addEventListener('hashchange',showYear);
+
+  // Include all talks when printing and restore the reader's choices afterwards.
+  let closed = [];
+  window.addEventListener('beforeprint', () => {
+    closed = years.filter(year => !year.open);
+    closed.forEach(year => { year.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    closed.forEach(year => { year.open = false; });
+    closed = [];
+  });
+})();
+</script>
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
 
 
-</header>
-
-
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section">2026</h2>
-<ul>
-<li><strong>Building research credibility in technology education: Lessons from the SCORE project</strong> <br><em>Keynote presentation at the PATT46 Annual Conference</em></li>
-</ul>
-</section>
-<section id="section-1" class="level2">
-<h2 class="anchored" data-anchor-id="section-1">2025</h2>
-<ul>
-<li><p><strong>Developments in primary and secondary level technology education in Ireland</strong> <br><em>UNESCO International Conference on K-12 Technology and Engineering Education Curricula in the Era of Artificial Intelligence: Conceptual Innovation and Content Development</em></p></li>
-<li><p><strong>Spatial ability and learning in Graphics</strong> <br><em>University of Limerick</em></p></li>
-<li><p><strong>The future of technology education: Where are we heading?</strong> <br><em>İbn Haldun University &amp; Turkish Technology Team (T3 Foundation)</em></p></li>
-</ul>
-</section>
-<section id="section-2" class="level2">
-<h2 class="anchored" data-anchor-id="section-2">2024</h2>
-<ul>
-<li><p><strong>The current status of technology education in Ireland</strong> <br><em>UNESCO International Conference on K-12 Technology and Engineering Education Schools in the Digital Age: Global Perspectives and Multiple Paths</em></p></li>
-<li><p><strong>Technology education in Ireland: Ongoing practice reforms &amp; research initiatives</strong> <br><em>Virginia Polytechnic Institute and State University</em></p></li>
-<li><p><strong>Teaching open science principles and practices to research students</strong> <br><em>Regional University Network - European University</em></p></li>
-</ul>
-</section>
-<section id="section-3" class="level2">
-<h2 class="anchored" data-anchor-id="section-3">2023</h2>
-<ul>
-<li><p><strong>How can we increase the credibility of technology education research?</strong> <br><em>KTH Royal Institute of Technology</em></p></li>
-<li><p><strong>Spatial ability in engineering and physics: Supporting students in learning about and working with free-body diagrams</strong> <br><em>KTH Royal Institute of Technology</em></p></li>
-<li><p><strong>An immersive approach to teaching open science principles and practices to research students</strong> <br><em>Regional University Network - European University</em></p></li>
-<li><p><strong>The role of research and an international journal for technology teacher education</strong> <br><em>Keynote presentation at the ITEEA 85th Annual Conference</em></p></li>
-</ul>
-</section>
-<section id="section-4" class="level2">
-<h2 class="anchored" data-anchor-id="section-4">2022</h2>
-<ul>
-<li><p><strong>Theorising and investigating the causal mechanism between spatial ability and STEM education</strong> <br><em>Linköping University</em></p></li>
-<li><p><strong>Using comparative judgement for educational assessment (with Dr Eva Hartell)</strong> <br><em>Memorial University of Newfoundland</em></p></li>
-<li><p><strong>Developments in Adaptive Comparative Judgement for Assessment in Technology Education in Ireland</strong> <br><em>Keynote address at the Annual Swedish Technology Education Research Conference, Linköping University</em></p></li>
-<li><p><strong>An introduction to comparative judgement for educational assessment</strong> <br><em>University of Sunderland</em></p></li>
-</ul>
-</section>
-<section id="section-5" class="level2">
-<h2 class="anchored" data-anchor-id="section-5">2021</h2>
-<ul>
-<li><p><strong>Comparative judgement: An overview (with Dr Eva Hartell)</strong> <br><em>Memorial University of Newfoundland</em></p></li>
-<li><p><strong>Academic perspective of life as a postgraduate (Invited panelist)</strong> <br><em>Shannon Region Postgraduate Research Conference</em></p></li>
-</ul>
-
-
-</section>
-
-</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
