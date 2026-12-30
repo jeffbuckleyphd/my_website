@@ -212,6 +212,10 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
   #jb-talks .it-archive::details-content { content-visibility: visible; }
   #jb-talks .it-timeline h2 { break-after: avoid; }
 }
+.jb-output-links { display:flex; flex-wrap:wrap; gap:.45rem; margin-top:.8rem; }
+.jb-output-links a { font-size:.9rem; font-weight:550; border:1px solid #aac6bf; border-radius:1.6rem; padding:.28rem .78rem; background:#f0f6f2; color:#05464e; text-decoration:none; overflow-wrap:anywhere; }
+.jb-output-links a:is(:hover,:focus-visible) { color:#983d34; text-decoration:underline; }
+#jb-events .pw-meta { flex-wrap:wrap; }
 </style>
 
 
@@ -303,146 +307,98 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
   </header>
 
   <div class="jb-wrap it-timeline">
-    <!-- To add a talk, copy one article into the appropriate year's it-list.
-         The Keynote line is optional. The first talk in the first year is featured.
-         Keep the section IDs intact so that older links still work. -->
-
-    <section class="it-year" id="section" aria-labelledby="year-2026">
-      <h2 id="year-2026">2026</h2>
-      <div class="it-list">
-        <article>
-          <div class="jb-kicker">Keynote</div>
-          <h3>Building research credibility in technology education: Lessons from the SCORE project</h3>
-          <p>PATT46 Annual Conference</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="it-year" id="section-1" aria-labelledby="year-2025">
-      <h2 id="year-2025">2025</h2>
-      <div class="it-list">
-        <article>
-          <h3>Developments in primary and secondary level technology education in Ireland</h3>
-          <p>UNESCO International Conference on K-12 Technology and Engineering Education Curricula in the Era of Artificial Intelligence: Conceptual Innovation and Content Development</p>
-        </article>
-
-        <article>
-          <h3>Spatial ability and learning in Graphics</h3>
-          <p>University of Limerick</p>
-        </article>
-
-        <article>
-          <h3>The future of technology education: Where are we heading?</h3>
-          <p>İbn Haldun University &amp; Turkish Technology Team (T3 Foundation)</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="it-year" id="section-2" aria-labelledby="year-2024">
-      <h2 id="year-2024">2024</h2>
-      <div class="it-list">
-        <article>
-          <h3>The current status of technology education in Ireland</h3>
-          <p>UNESCO International Conference on K-12 Technology and Engineering Education Schools in the Digital Age: Global Perspectives and Multiple Paths</p>
-        </article>
-
-        <article>
-          <h3>Technology education in Ireland: Ongoing practice reforms &amp; research initiatives</h3>
-          <p>Virginia Polytechnic Institute and State University</p>
-        </article>
-
-        <article>
-          <h3>Teaching open science principles and practices to research students</h3>
-          <p>Regional University Network - European University</p>
-        </article>
-      </div>
-    </section>
-
-    <details class="it-archive" id="section-3">
-      <summary>
-        <h2 id="year-2023">
-          <span>2023</span>
-          <span class="it-count">4 talks</span>
-          <span class="it-sign" aria-hidden="true"></span>
-        </h2>
-      </summary>
-      <div class="it-list">
-        <article>
-          <h3>How can we increase the credibility of technology education research?</h3>
-          <p>KTH Royal Institute of Technology</p>
-        </article>
-
-        <article>
-          <h3>Spatial ability in engineering and physics: Supporting students in learning about and working with free-body diagrams</h3>
-          <p>KTH Royal Institute of Technology</p>
-        </article>
-
-        <article>
-          <h3>An immersive approach to teaching open science principles and practices to research students</h3>
-          <p>Regional University Network - European University</p>
-        </article>
-
-        <article>
-          <div class="jb-kicker">Keynote</div>
-          <h3>The role of research and an international journal for technology teacher education</h3>
-          <p>ITEEA 85th Annual Conference</p>
-        </article>
-      </div>
-    </details>
-
-    <details class="it-archive" id="section-4">
-      <summary>
-        <h2 id="year-2022">
-          <span>2022</span>
-          <span class="it-count">4 talks</span>
-          <span class="it-sign" aria-hidden="true"></span>
-        </h2>
-      </summary>
-      <div class="it-list">
-        <article>
-          <h3>Theorising and investigating the causal mechanism between spatial ability and STEM education</h3>
-          <p>Linköping University</p>
-        </article>
-
-        <article>
-          <h3>Using comparative judgement for educational assessment (with Dr Eva Hartell)</h3>
-          <p>Memorial University of Newfoundland</p>
-        </article>
-
-        <article>
-          <div class="jb-kicker">Keynote</div>
-          <h3>Developments in Adaptive Comparative Judgement for Assessment in Technology Education in Ireland</h3>
-          <p>Annual Swedish Technology Education Research Conference, Linköping University</p>
-        </article>
-
-        <article>
-          <h3>An introduction to comparative judgement for educational assessment</h3>
-          <p>University of Sunderland</p>
-        </article>
-      </div>
-    </details>
-
-    <details class="it-archive" id="section-5">
-      <summary>
-        <h2 id="year-2021">
-          <span>2021</span>
-          <span class="it-count">2 talks</span>
-          <span class="it-sign" aria-hidden="true"></span>
-        </h2>
-      </summary>
-      <div class="it-list">
-        <article>
-          <h3>Comparative judgement: An overview (with Dr Eva Hartell)</h3>
-          <p>Memorial University of Newfoundland</p>
-        </article>
-
-        <article>
-          <h3>Academic perspective of life as a postgraduate (Invited panelist)</h3>
-          <p>Shannon Region Postgraduate Research Conference</p>
-        </article>
-      </div>
-    </details>
-
+<section class="it-year" id="section" aria-labelledby="year-2026"><h2 id="year-2026">2026</h2>
+<div class="it-list">
+<article id="talk-score-project-2026">
+<div class="jb-kicker">Keynote</div>
+<h3>Building research credibility in technology education: Lessons from the SCORE project</h3><p>PATT46 Annual Conference</p>
+</article>
+<article id="talk-strategic-dissemination-2026">
+<div class="jb-kicker">Keynote</div>
+<h3>What do you want your research to make possible? Strategic dissemination across an academic career</h3><p>2026 Technological University of the Shannon: Midlands Midwest Staff Research Day</p>
+</article>
+<article id="talk-spatial-ability-fnd-2026">
+<div class="jb-kicker">Keynote</div>
+<h3>Spatial ability and achievement in STEM education: Definition, evidence, and implications</h3><p>2026 Swedish Association for Research in Science Education (Forskning i Naturvetenskapernas Didaktik: FND) conference</p>
+</article>
+<article id="talk-humanity-unesco-2026">
+<div class="jb-kicker">Keynote</div>
+<h3>Understanding humanity through technology education in the age of AI</h3><p>UNESCO Inheritance and Innovation of Technology and Engineering Education in the Era of Artificial Intelligence</p>
+</article>
+</div>
+</section>
+<section class="it-year" id="section-1" aria-labelledby="year-2025"><h2 id="year-2025">2025</h2>
+<div class="it-list">
+<article id="talk-technology-education-ireland-2025">
+<div class="jb-kicker">Keynote</div>
+<h3>Developments in primary and secondary level technology education in Ireland</h3><p>UNESCO International Conference on K-12 Technology and Engineering Education Curricula in the Era of Artificial Intelligence: Conceptual Innovation and Content Development</p>
+</article>
+<article id="talk-graphics-spatial-ability-2025">
+<h3>Spatial ability and learning in Graphics</h3><p>University of Limerick</p>
+</article>
+<article id="talk-future-technology-education-2025">
+<h3>The future of technology education: Where are we heading?</h3><p>İbn Haldun University &amp; Turkish Technology Team (T3 Foundation)</p>
+</article>
+</div>
+</section>
+<section class="it-year" id="section-2" aria-labelledby="year-2024"><h2 id="year-2024">2024</h2>
+<div class="it-list">
+<article id="talk-technology-education-status-2024">
+<div class="jb-kicker">Keynote</div>
+<h3>The current status of technology education in Ireland</h3><p>UNESCO International Conference on K-12 Technology and Engineering Education Schools in the Digital Age: Global Perspectives and Multiple Paths</p>
+</article>
+<article id="talk-practice-reforms-2024">
+<h3>Technology education in Ireland: Ongoing practice reforms &amp; research initiatives</h3><p>Virginia Polytechnic Institute and State University</p>
+</article>
+<article id="talk-teaching-open-science-2024">
+<h3>Teaching open science principles and practices to research students</h3><p>Regional University Network - European University</p>
+</article>
+</div>
+</section>
+<details class="it-archive" id="section-3"><summary><h2 id="year-2023"><span>2023</span><span class="it-count">4 talks</span><span class="it-sign" aria-hidden="true"></span></h2></summary>
+<div class="it-list">
+<article id="talk-research-credibility-2023">
+<h3>How can we increase the credibility of technology education research?</h3><p>KTH Royal Institute of Technology</p>
+</article>
+<article id="talk-free-body-diagrams-2023">
+<h3>Spatial ability in engineering and physics: Supporting students in learning about and working with free-body diagrams</h3><p>KTH Royal Institute of Technology</p>
+</article>
+<article id="talk-immersive-open-science-2023">
+<h3>An immersive approach to teaching open science principles and practices to research students</h3><p>Regional University Network - European University</p>
+</article>
+<article id="talk-journal-teacher-education-2023">
+<div class="jb-kicker">Keynote</div>
+<h3>The role of research and an international journal for technology teacher education</h3><p>ITEEA 85th Annual Conference</p>
+</article>
+</div>
+</details>
+<details class="it-archive" id="section-4"><summary><h2 id="year-2022"><span>2022</span><span class="it-count">4 talks</span><span class="it-sign" aria-hidden="true"></span></h2></summary>
+<div class="it-list">
+<article id="talk-spatial-stem-mechanism-2022">
+<h3>Theorising and investigating the causal mechanism between spatial ability and STEM education</h3><p>Linköping University</p>
+</article>
+<article id="talk-comparative-judgement-hartell-2022">
+<h3>Using comparative judgement for educational assessment (with Dr Eva Hartell)</h3><p>Memorial University of Newfoundland</p>
+</article>
+<article id="talk-adaptive-comparative-judgement-2022">
+<div class="jb-kicker">Keynote</div>
+<h3>Developments in Adaptive Comparative Judgement for Assessment in Technology Education in Ireland</h3><p>Annual Swedish Technology Education Research Conference, Linköping University</p>
+</article>
+<article id="talk-comparative-judgement-intro-2022">
+<h3>An introduction to comparative judgement for educational assessment</h3><p>University of Sunderland</p>
+</article>
+</div>
+</details>
+<details class="it-archive" id="section-5"><summary><h2 id="year-2021"><span>2021</span><span class="it-count">2 talks</span><span class="it-sign" aria-hidden="true"></span></h2></summary>
+<div class="it-list">
+<article id="talk-comparative-judgement-overview-2021">
+<h3>Comparative judgement: An overview (with Dr Eva Hartell)</h3><p>Memorial University of Newfoundland</p>
+</article>
+<article id="talk-postgraduate-life-2021">
+<h3>Academic perspective of life as a postgraduate (Invited panelist)</h3><p>Shannon Region Postgraduate Research Conference</p>
+</article>
+</div>
+</details>
   </div>
 </main>
 
