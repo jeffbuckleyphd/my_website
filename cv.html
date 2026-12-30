@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Jeffrey Buckley’s academic appointments, education, publications and professional service. Read or download his curriculum vitae as a PDF.">
 
-<title>Curriculum Vitae – Jeffrey Buckley, PhD</title>
+<title>Curriculum vitae – Jeffrey Buckley, PhD</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -85,9 +85,10 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
 </script>
 
 
+<link rel="stylesheet" href="cv-viewer/cv.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#jb-cv">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -155,50 +156,90 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Curriculum Vitae</h1>
-</div>
 
 
 
-<div class="quarto-title-meta">
 
-    
-  
-    
+<!-- update_cv.R supplies cv.pdf before the site renders. No dates or page counts to edit here. -->
+<main id="jb-cv" aria-labelledby="cv-title" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+  <header class="jb-hero">
+    <div class="jb-wrap cv-intro">
+      <div class="jb-kicker">Academic profile</div>
+      <h1 id="cv-title">Curriculum vitae</h1>
+      <p>Academic appointments, education, publications and professional service.</p>
+      <a class="btn btn-primary cv-download" id="cv-download" href="cv.pdf" download="Jeffrey-Buckley-CV.pdf">
+        Download CV <i class="bi bi-download" aria-hidden="true"></i>
+      </a>
+    </div>
+  </header>
+
+  <div class="jb-wrap cv-layout">
+    <section class="cv-info" aria-labelledby="cv-name">
+      <div class="jb-kicker">Document</div>
+      <h2 id="cv-name">Jeffrey Buckley, PhD</h2>
+      <p>PDF<span id="cv-count"></span></p>
+      <a class="cv-link" id="cv-expand" href="cv.pdf" target="_blank" rel="noopener">
+        <span>Open full PDF</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="cv-reader" id="cv-reader" aria-label="Curriculum vitae preview">
+      <div class="cv-bar headroom-target">
+        <div class="cv-file"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> CV.pdf</div>
+        <button id="cv-zoom" class="cv-tool" type="button" aria-label="Zoom in" title="Zoom in" hidden="">
+          <i class="bi bi-zoom-in" aria-hidden="true"></i>
+        </button>
+        <div class="cv-pages" id="cv-pages" role="group" aria-label="Page navigation" hidden="">
+          <button type="button" class="cv-tool" id="cv-prev" aria-label="Previous page" title="Previous page">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i>
+          </button>
+          <label class="cv-current">
+            <input id="cv-number" type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off" spellcheck="false" aria-label="Page number" aria-describedby="cv-total">
+            <span id="cv-total"></span>
+          </label>
+          <button type="button" class="cv-tool" id="cv-next" aria-label="Next page" title="Next page">
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="cv-tools">
+          <a class="cv-tool cv-save" href="cv.pdf" download="Jeffrey-Buckley-CV.pdf" aria-label="Download CV as a PDF" title="Download CV">
+            <i class="bi bi-download" aria-hidden="true"></i>
+          </a>
+          <a class="cv-tool" id="cv-open" href="cv.pdf" target="_blank" rel="noopener" aria-label="Open PDF in a new tab" title="Open PDF in a new tab">
+            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+          </a>
+          <button class="cv-tool" type="button" id="cv-exit" aria-label="Exit full screen" title="Exit full screen" hidden="">
+            <i class="bi bi-fullscreen-exit" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+      <div class="cv-stage" id="cv-stage">
+        <div id="cv-paper">
+          <p class="cv-message"><a href="cv.pdf" target="_blank" rel="noopener">Open Jeffrey Buckley’s CV as a PDF</a></p>
+        </div>
+      </div>
+      <div id="cv-status" class="visually-hidden" role="status" aria-live="polite"></div>
+    </section>
+
+    <nav class="cv-related" aria-label="Related pages">
+      <div class="jb-kicker">Related pages</div>
+      <a class="cv-link" href="./publications/index.html"><span>Publications</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      <a class="cv-link" href="./editorial_work.html"><span>Editorial work</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      <a class="cv-link" href="./teaching/index.html"><span>Teaching</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+    </nav>
   </div>
-  
-
-
-</header>
-
-
-<div class="cv-container">
-<p><iframe src="cv.pdf" width="100%" height="800px" style="border: none;"> </iframe></p>
-</div>
+</main>
+<script src="cv-viewer/viewer.js" defer=""></script>
 
 
 
-</main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
