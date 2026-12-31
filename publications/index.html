@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c9e4e764d6b6ff01109227610873bdc1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-359615bf21a1bb8d1f9e8dd477446272.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -210,7 +210,7 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
   #jb-publications .pub-layout.pub-active { padding-top: 1rem; }
   #jb-publications .pub-head h2 { font-size: clamp(1.42rem,5.5vw,1.84rem); text-wrap: pretty; }
   #jb-publications .pub-head { gap: .5rem; padding-bottom: .87rem; }
-  #jb-publications .pub-head select { min-width: 0; max-width: 44%; padding-inline: .33rem; }
+  #jb-publications .pub-head select { min-width: 0; max-width: 46%; flex-shrink: 0; padding-inline: .33rem; }
   #jb-publications article { display: block; padding-block: 1.15rem .92rem; }
   #jb-publications .pub-details h3 { font-size: 1.29rem; line-height: 1.18; }
   #jb-publications .pub-by, #jb-publications .pub-source { line-height: 1.55; font-size: .95rem; }
@@ -371,7 +371,7 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     <section class="pub-main" aria-labelledby="pub-title">
       <div class="pub-head">
         <h2 id="pub-title" tabindex="-1">All publications</h2>
-        <select id="pub-year" aria-label="Publication year" hidden=""></select>
+        <select id="pub-year" aria-label="Publication year or status" hidden=""></select>
       </div>
       <p class="visually-hidden" id="pub-status" role="status" aria-atomic="true"></p>
       <div class="pub-empty" hidden="">
@@ -1838,7 +1838,7 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     ['editorials','Editorials'], ['public-writing','Public writing'], ['books','Books'], ['other','Other']
   ]);
   const items = Array.from(root.querySelectorAll('#pub-list > article'),el => ({
-    el, kind:el.dataset.kind, year:el.dataset.year, meta:el.querySelector('.pub-meta'),
+    el, kind:el.dataset.kind, year:el.dataset.year, stage:el.dataset.stage, meta:el.querySelector('.pub-meta'),
     index:normalise([el.textContent,el.dataset.alias,el.querySelector('.pub-original')?.href,
       el.querySelector('.pub-by').dataset.authors].join(' '))
   }));
@@ -1846,17 +1846,25 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
   const pages = $('#pub-pages'), title = $('#pub-title'), status = $('#pub-status');
   const tabs = new Map();
   const pageSize = 10;
-  const yearsFor = rows => Array.from(new Set(rows.map(i => i.year))).sort((a,b) => b.localeCompare(a));
-  const initial = items.some(i => i.kind==='journal-articles') ? 'journal-articles' : 'all';
-  const recent = yearsFor(items.filter(i => i.kind===initial && Number(i.year)<=new Date().getFullYear() && /^\d{4}$/.test(i.year)))[0] || 'all';
-  let kind = initial, year = recent, page = 0, automatic = true, restoreInitial = false;
+  // The R build already orders the list, with undated work first.
+  // Derive the available filters from the records, so unused stages disappear.
+  const yearsFor = rows => {
+    const stages = new Set(), years = new Set();
+    for (const {year, stage} of rows) {
+      if (['In press','Accepted','Forthcoming'].includes(stage)) stages.add(stage);
+      if (/^[0-9]{4}$/.test(year)) years.add(year);
+      else if (year) stages.add(year);
+    }
+    return [...stages, ...Array.from(years).sort((a,b) => b.localeCompare(a))];
+  };
+  let kind = 'all', year = 'all', page = 0;
 
   function navigate(fn) {
     fn(); render();
     title.focus({preventScroll:true}); title.scrollIntoView({block:'start'});
   }
   function chooseKind(value) {
-    kind=value; year='all'; page=0; automatic=false; restoreInitial=false;
+    kind=value; year='all'; page=0;
     render();
   }
   function render() {
@@ -1870,7 +1878,7 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     if (year !== 'all' && !options.includes(year)) options.push(year);
     years.replaceChildren(new Option('All years','all'),...options.map(y => new Option(y,y)));
     years.value=year;
-    const rows = byType.filter(i => year==='all'||i.year===year);
+    const rows = byType.filter(i => year==='all'||i.year===year||i.stage===year);
     const total = rows.length;
     const limit = year==='all' ? pageSize : Math.max(pageSize,total);
     page = Math.max(0,Math.min(page,Math.ceil(total/limit)-1));
@@ -1896,7 +1904,7 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
       function linkYear(y,prev) {
         const description=y+' '+(kind==='all' ? 'publications' : categories.get(kind).toLowerCase());
         const nav=button(prev?'pub-prev':'pub-next',description,() => navigate(() => {
-          year=y; automatic=false; restoreInitial=false; page=0;
+          year=y; page=0;
         }));
         if (prev) nav.prepend(icon('arrow-left'),' '); else nav.append(' ',icon('arrow-right'));
         pages.append(nav);
@@ -1938,15 +1946,10 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     }
     types.addEventListener('change',()=>chooseKind(types.value));
     years.addEventListener('change',()=>{
-      year=years.value; page=0; automatic=false; restoreInitial=false; render();
+      year=years.value; page=0; render();
     });
     search.addEventListener('input',()=>{
-      // A search from the landing view covers the complete archive. Keep deliberate filters.
-      if(search.value.trim() && automatic) {
-        kind='all'; year='all'; automatic=false; restoreInitial=true;
-      } else if(!search.value.trim() && restoreInitial) {
-        kind=initial; year=recent; automatic=true; restoreInitial=false;
-      }
+      // Search all outputs by default and respect any explicit filters.
       page=0; render();
     });
     $('.pub-reset').addEventListener('click',()=>{
@@ -1955,29 +1958,32 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
     root.addEventListener('keydown',e=>{
       if(e.key==='Escape' && showing) { e.preventDefault(); closeCitation(true); }
     });
-    const target=location.hash.slice(1);
-    const hit=items.find(i=>i.el.id===target || i.el.id+'-title'===target);
-    const siteSearch=new URLSearchParams(location.search).get('q');
-    if(hit) {
-      kind=hit.kind; year=hit.year; automatic=false;
-    } else if(categories.has(target)) {
-      kind=target; year='all'; automatic=false;
-    } else if (/^\d{4}$/.test(target)) {
-      kind='all'; year=target; automatic=false;
-    } else if(siteSearch || search.value) {
-      search.value=siteSearch || search.value; kind='all'; year='all'; automatic=false; restoreInitial=true;
+    function applyArchiveTarget() {
+      const target=location.hash.slice(1);
+      const stageOrYear=target.replace(/%20/gi,' ');
+      const hit=items.find(i=>i.el.id===target || i.el.id+'-title'===target);
+      if(hit) {
+        kind=hit.kind; year=hit.year;
+        requestAnimationFrame(()=>hit.el.scrollIntoView({block:'start'}));
+      } else if(categories.has(target)) {
+        kind=target; year='all';
+      } else if(yearsFor(items).includes(stageOrYear)) {
+        kind='all'; year=stageOrYear;
+      } else {
+        return false;
+      }
+      search.value=''; page=0;
+      return true;
     }
+    // Quarto may have already removed ?q= from the address bar.
+    const arrival = window.performance?.getEntriesByType?.('navigation')?.[0]?.name;
+    const siteSearch = new URL(arrival || location.href).searchParams.get('q');
+    if(!applyArchiveTarget() && siteSearch) search.value=siteSearch;
     render();
     for(const sel of ['.pub-search','.pub-filters','#pub-year']) $(sel).hidden=false;
     $('.pub-layout').classList.add('pub-active');
-    if(hit) requestAnimationFrame(()=>hit.el.scrollIntoView({block:'start'}));
     window.addEventListener('hashchange', () => {
-      const key = location.hash.slice(1);
-      const next = items.find(row => row.el.id===key || row.el.id+'-title'===key);
-      if (!next) return;
-      search.value=''; kind=next.kind; year=next.year; page=0;
-      automatic=false; restoreInitial=false; render();
-      requestAnimationFrame(() => next.el.scrollIntoView({block:'start'}));
+      if(applyArchiveTarget()) render();
     });
   }
 
@@ -2684,7 +2690,7 @@ gtag('config', 'G-FSSZB7LV6E', { 'anonymize_ip': true});
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p><a href="https://scholar.google.com/citations?user=1URbOoYAAAAJ&amp;hl=en" target="_blank">Google Scholar ↗</a> <a href="https://orcid.org/0000-0002-8292-5642" target="_blank">ORCID ↗</a> <a href="https://www.researchgate.net/profile/Jeffrey-Buckley?ev=hdr_xprf" target="_blank">ResearchGate ↗</a> <a href="https://www.linkedin.com/in/jeffrey-buckley/" target="_blank">LinkedIn ↗</a> <a href="https://bsky.app/profile/jeffbuckley92.bsky.social" target="_blank">Bluesky ↗</a><br> <a href="mailto:jeffrey.buckley@tus.ie">Email</a> <a href="https://research.tus.ie/en/persons/jeffrey-buckley/" target="_blank">TUS profile ↗</a> <a href="https://github.com/jeffbuckleyphd" target="_blank">GitHub ↗</a> <a href="https://cater-network.com/apps/openacj.html" target="_blank">OpenACJ ↗</a> <a href="https://cater-network.com/apps/openlinkography.html" target="_blank">OpenLinkography ↗</a></p>
+<p><span class="jb-profiles"> <a href="https://scholar.google.com/citations?user=1URbOoYAAAAJ&amp;hl=en" class="jb-google-scholar" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">Google Scholar</a> <a href="https://orcid.org/0000-0002-8292-5642" class="jb-orcid" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID">ORCID</a> <a href="https://www.researchgate.net/profile/Jeffrey-Buckley?ev=hdr_xprf" class="jb-researchgate" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate">ResearchGate</a> <a href="https://www.linkedin.com/in/jeffrey-buckley/" class="jb-linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">LinkedIn</a> <a href="https://bsky.app/profile/jeffbuckley92.bsky.social" class="jb-bluesky" target="_blank" rel="noopener noreferrer" aria-label="Bluesky" title="Bluesky">Bluesky</a> <a href="https://github.com/jeffbuckleyphd" class="jb-github" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">GitHub</a> </span> <span class="jb-universities"> <a href="https://research.tus.ie/en/persons/jeffrey-buckley/" target="_blank" rel="noopener noreferrer" aria-label="TUS profile" title="Technological University of the Shannon">TUS</a> · <a href="https://liu.se/en/employee/jefbu75" target="_blank" rel="noopener noreferrer" aria-label="Linköping University profile" title="Linköping University">Linköping University</a> </span></p>
 </div>
   </div>
 </footer>

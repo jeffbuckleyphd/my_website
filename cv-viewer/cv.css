@@ -179,6 +179,10 @@
 #jb-cv .cv-native .cv-direct { display: block; text-align: center; padding: 3rem 1rem; }
 #jb-cv .cv-native iframe { display: block; border: none; width: 100%; height: clamp(26rem, 80vh, 60rem); }
 
+/* PDF.js puts its measuring canvas directly under body. Keep it out of the
+   page layout without changing the visible CV, text selection or links. */
+body > canvas.hiddenCanvasElement { display: none !important; }
+
 /* PDF.js renders the page, followed by selectable text and active PDF links. */
 #jb-cv .cv-text, #jb-cv .cv-annotations {
   position: absolute;
